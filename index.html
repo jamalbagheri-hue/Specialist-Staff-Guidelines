@@ -1,0 +1,523 @@
+﻿<!DOCTYPE html>
+<html lang="fa" dir="rtl" data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>دستورالعمل، بخشنامه ها و آیین نامه های نیروی های تخصصی بالینی</title>
+<meta name="description" content="دسترسی یکجا به دستورالعمل‌ها، راهنماها و چک‌لیست‌های بهداشت محیط بیمارستان">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Vazirmatn:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+<style>
+:root{
+  --primary:#4F46E5; --primary-hover:#4338CA; --on-primary:#FFFFFF;
+  --accent:#10B981; --accent-soft:#D1FAE5; --accent-ink:#065F46;
+  --bg:#F8FAFC; --surface:#FFFFFF; --surface-2:#F1F5F9;
+  --text:#0F172A; --muted:#64748B; --border:#E2E8F0; --ring:rgba(79,70,229,.45);
+  --shadow:0 1px 2px rgba(15,23,42,.06),0 10px 30px -14px rgba(15,23,42,.22);
+  --glass:rgba(255,255,255,.78);
+  --grad:linear-gradient(135deg,#4F46E5 0%,#7C3AED 55%,#10B981 140%);
+  --font-sans:"Inter","Vazirmatn",system-ui,sans-serif;
+  --font-fa:"Vazirmatn","Inter",Tahoma,sans-serif;
+  --ease:cubic-bezier(.2,.7,.2,1);
+  --fs-12:.75rem; --fs-14:.875rem; --fs-16:1rem; --fs-18:1.125rem; --fs-20:1.25rem;
+  --fs-24:1.5rem; --fs-32:2rem; --fs-48:3rem; --fs-64:4rem;
+  --radius:16px; --radius-lg:24px; --nav-h:68px;
+}
+[data-theme="dark"]{
+  --primary:#6366F1; --primary-hover:#818CF8;
+  --accent:#34D399; --accent-soft:rgba(16,185,129,.16); --accent-ink:#6EE7B7;
+  --bg:#0B1120; --surface:#111827; --surface-2:#1E293B;
+  --text:#F1F5F9; --muted:#94A3B8; --border:#1E293B; --ring:rgba(129,140,248,.6);
+  --shadow:0 1px 2px rgba(0,0,0,.4),0 14px 36px -14px rgba(0,0,0,.7);
+  --glass:rgba(11,17,32,.74);
+  --grad:linear-gradient(135deg,#6366F1 0%,#A855F7 55%,#34D399 140%);
+}
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:var(--font-fa);font-size:var(--fs-16);line-height:1.6;color:var(--text);background:var(--bg);transition:background-color .3s var(--ease),color .3s var(--ease);-webkit-font-smoothing:antialiased;overflow-x:hidden}
+a{color:inherit;text-decoration:none}
+h1,h2,h3,h4{font-family:var(--font-sans),var(--font-fa);margin:0;line-height:1.15;font-weight:800;letter-spacing:-.02em}
+h2{font-size:var(--fs-32)}
+h3{font-size:var(--fs-20);letter-spacing:-.01em}
+p{margin:0}
+.lead{font-size:var(--fs-18);line-height:1.6;color:var(--muted)}
+.eyebrow{display:inline-flex;align-items:center;gap:8px;font-size:var(--fs-14);font-weight:700;color:var(--primary);letter-spacing:.02em}
+.gradient-text{background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent}
+.container{width:100%;max-width:1200px;margin-inline:auto;padding-inline:clamp(16px,4vw,32px)}
+.grid-12{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:24px}
+.section{padding-block:clamp(64px,9vw,112px);position:relative}
+.section-head{max-width:640px;margin:0 auto 48px;text-align:center}
+.section-head p{margin-top:14px}
+.skip{position:absolute;top:-100px;right:16px;z-index:999;background:var(--primary);color:var(--on-primary);padding:10px 16px;border-radius:10px;font-weight:700}
+.skip:focus{top:12px}
+:focus-visible{outline:3px solid var(--ring);outline-offset:3px;border-radius:8px}
+kbd{font-size:12px;border:1px solid var(--border);border-radius:6px;padding:2px 8px;color:var(--muted);background:var(--glass)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:46px;padding:0 22px;border-radius:12px;border:1px solid transparent;font:inherit;font-weight:700;font-size:var(--fs-16);cursor:pointer;white-space:nowrap;transition:transform .2s var(--ease),background-color .2s var(--ease),box-shadow .25s var(--ease),border-color .2s}
+.btn:hover{transform:translateY(-2px)}
+.btn:active{transform:translateY(0) scale(.98)}
+.btn-primary{background:var(--primary);color:var(--on-primary);box-shadow:0 10px 24px -10px var(--primary)}
+.btn-primary:hover{background:var(--primary-hover)}
+.btn-ghost{background:transparent;color:var(--text);border-color:var(--border)}
+.btn-ghost:hover{border-color:var(--primary);color:var(--primary)}
+.btn-sm{min-height:40px;padding:0 16px;font-size:var(--fs-14);border-radius:10px}
+.btn svg{width:18px;height:18px}
+.btn-group{display:flex;flex-wrap:wrap;gap:12px}
+.nav{position:sticky;top:0;z-index:100;height:var(--nav-h);background:var(--glass);backdrop-filter:saturate(180%) blur(14px);-webkit-backdrop-filter:saturate(180%) blur(14px);border-bottom:1px solid var(--border);transition:box-shadow .3s var(--ease)}
+.nav.scrolled{box-shadow:var(--shadow)}
+.nav .container{height:100%;display:flex;align-items:center;justify-content:space-between;gap:16px}
+.logo{display:flex;align-items:center;gap:10px;font-family:var(--font-sans),var(--font-fa);font-weight:800;font-size:var(--fs-18);letter-spacing:-.01em}
+.logo-mark{width:38px;height:38px;border-radius:12px;background:var(--grad);display:grid;place-items:center;color:#fff;box-shadow:0 8px 18px -8px var(--primary)}
+.logo-mark svg{width:20px;height:20px}
+.nav-links{display:flex;align-items:center;gap:6px;list-style:none;margin:0;padding:0}
+.nav-links a{padding:8px 14px;border-radius:10px;font-size:var(--fs-14);font-weight:600;color:var(--muted);transition:color .2s,background-color .2s}
+.nav-links a:hover{color:var(--text);background:var(--surface-2)}
+.nav-actions{display:flex;align-items:center;gap:10px}
+.icon-btn{width:40px;height:40px;border-radius:10px;border:1px solid var(--border);background:var(--surface);color:var(--text);display:grid;place-items:center;cursor:pointer;transition:border-color .2s,transform .2s var(--ease)}
+.icon-btn:hover{border-color:var(--primary);transform:rotate(12deg)}
+.icon-btn svg{width:18px;height:18px}
+.theme-icon-dark{display:none}
+[data-theme="dark"] .theme-icon-light{display:none}
+[data-theme="dark"] .theme-icon-dark{display:block}
+.hero{position:relative;min-height:min(78vh,640px);display:flex;align-items:center;padding-block:clamp(64px,9vw,112px);overflow:hidden;text-align:center;color:#fff;background-color:#0F172A;background-size:cover;background-position:center;background-repeat:no-repeat;isolation:isolate}
+.hero::after{content:"";position:absolute;inset:0;z-index:-1;background:radial-gradient(60% 60% at 85% 0%,rgba(16,185,129,.25),transparent 70%),radial-gradient(50% 50% at 0% 100%,rgba(79,70,229,.35),transparent 70%);pointer-events:none}
+.hero .container{width:100%}
+.dot-live{width:8px;height:8px;border-radius:50%;background:var(--accent);box-shadow:0 0 0 4px var(--accent-soft);animation:pulse 2s infinite}
+.site-title{margin:0 auto;max-width:900px;font-family:var(--font-fa);font-weight:900;font-size:clamp(22px,3.6vw,40px);line-height:1.75;letter-spacing:-.01em;color:#fff;text-shadow:0 4px 24px rgba(0,0,0,.45)}
+.site-title .gradient-text{background:linear-gradient(90deg,#A5B4FC,#6EE7B7);-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero-text{max-width:900px;margin-inline:auto}
+.hero .lead{margin:18px auto 0;max-width:640px;color:rgba(255,255,255,.88)}
+.hero .btn-group{justify-content:center;margin-top:30px}
+.hero .btn-ghost{color:#fff;border-color:rgba(255,255,255,.45);background:rgba(255,255,255,.06)}
+.hero .btn-ghost:hover{border-color:#fff;color:#fff;background:rgba(255,255,255,.14)}
+
+.trust{padding-block:36px;border-block:1px solid var(--border);background:var(--surface)}
+.trust-inner{display:flex;flex-wrap:wrap;justify-content:space-around;align-items:center;gap:24px 40px}
+.trust-stat{text-align:center}
+.trust-stat b{display:block;font-family:var(--font-sans),var(--font-fa);font-size:var(--fs-32);font-weight:800;letter-spacing:-.02em;font-variant-numeric:tabular-nums}
+.trust-stat span{font-size:var(--fs-14);color:var(--muted)}
+.toolbar{display:flex;flex-direction:column;gap:14px;background:var(--glass);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border:1px solid var(--border);border-radius:var(--radius-lg);box-shadow:var(--shadow);padding:16px 18px;margin-bottom:28px}
+.search{display:flex;align-items:center;gap:10px;background:var(--surface-2);border-radius:var(--radius);padding:4px 16px;transition:box-shadow .3s}
+.search:focus-within{box-shadow:0 0 0 3px var(--ring)}
+.search input{flex:1;border:0;outline:0;font:inherit;font-size:16px;padding:12px 0;background:transparent;color:var(--text)}
+.search input::placeholder{color:var(--muted)}
+.chips{display:flex;gap:8px;flex-wrap:wrap}
+.chip{border:1px solid var(--border);background:var(--surface);color:var(--text);padding:7px 18px;border-radius:999px;cursor:pointer;font:inherit;font-size:14px;font-weight:600;transition:transform .2s var(--ease),border-color .2s,background-color .2s}
+.chip:hover{transform:translateY(-2px);border-color:var(--primary)}
+.chip.on{background:var(--primary);color:#fff;border-color:transparent;box-shadow:0 8px 18px -8px var(--primary)}
+.grid{display:grid;gap:18px}
+.cat{background:var(--surface);border:1px solid var(--border);border-radius:var(--radius-lg);box-shadow:var(--shadow);overflow:hidden;transition:border-color .3s,box-shadow .3s}
+.cat:hover{border-color:transparent;box-shadow:0 24px 50px -24px rgba(79,70,229,.4)}
+.cat summary{cursor:pointer;list-style:none;padding:18px 22px;display:flex;align-items:center;gap:14px;font-weight:700;font-size:var(--fs-18);transition:background-color .3s}
+.cat summary:hover{background:var(--surface-2)}
+.cat summary::-webkit-details-marker{display:none}
+.num{width:42px;height:42px;border-radius:14px;display:grid;place-items:center;color:#fff;font-weight:800;font-size:var(--fs-14);background:linear-gradient(135deg,var(--c1),var(--c2));box-shadow:0 10px 20px -10px var(--c1);flex-shrink:0;transition:transform .4s var(--ease);font-family:var(--font-sans)}
+.cat:hover .num{transform:rotate(-8deg) scale(1.06)}
+.cat-title{flex:1;font-family:var(--font-fa)}
+.cat-count{font-size:var(--fs-12);font-weight:600;color:var(--accent-ink);background:var(--accent-soft);padding:4px 12px;border-radius:999px;white-space:nowrap}
+.chev{color:var(--muted);transition:transform .35s var(--ease);font-size:var(--fs-14)}
+.cat:not([open]) .chev{transform:rotate(-90deg)}
+.files{padding:4px 14px 18px;display:grid;gap:6px}
+.file{display:flex;align-items:center;gap:12px;padding:11px 14px;border-radius:14px;text-decoration:none;color:var(--text);background:var(--surface-2);transition:transform .25s var(--ease),background-color .25s,box-shadow .25s}
+.file:hover{transform:translateX(-4px);background:var(--accent-soft);box-shadow:0 10px 22px -14px var(--accent)}
+.fname{flex:1;word-break:break-word;font-size:var(--fs-14)}
+.fsize{color:var(--muted);font-size:var(--fs-12);white-space:nowrap}
+.badge{min-width:50px;text-align:center;border-radius:9px;padding:3px 6px;font-size:11px;font-weight:700;color:#fff;background:#64748b;direction:ltr;font-family:var(--font-sans)}
+.b-pdf{background:linear-gradient(135deg,#EF4444,#F97316)}
+.b-jpg,.b-jpeg,.b-png{background:linear-gradient(135deg,#F59E0B,#EAB308)}
+.b-html,.b-htm{background:linear-gradient(135deg,#3B82F6,#6366F1)}
+.b-img{background:linear-gradient(135deg,#8B5CF6,#A855F7)}
+.b-doc{background:linear-gradient(135deg,#0EA5E9,#0284C7)}
+.empty{color:var(--muted);padding:10px 14px;margin:0}
+.none{display:none;text-align:center;color:var(--muted);padding:30px;border-radius:var(--radius-lg);background:var(--surface);border:1px dashed var(--border);margin-top:18px}
+.cta-box{position:relative;overflow:hidden;border-radius:32px;padding:clamp(36px,5vw,60px);text-align:center;color:#fff;background:linear-gradient(120deg,#4F46E5,#7C3AED,#0F766E);background-size:200% 200%;animation:gradmove 12s ease infinite;box-shadow:0 30px 60px -30px rgba(79,70,229,.6)}
+.cta-box h2{color:#fff;max-width:720px;margin-inline:auto;font-family:var(--font-fa);font-weight:900;line-height:1.5}
+.cta-box p{color:rgba(255,255,255,.85);margin:14px auto 0;max-width:560px}
+.cta-box .btn-group{justify-content:center;margin-top:26px}
+.btn-white{background:#fff;color:#312E81}
+.btn-white:hover{background:#F1F5F9}
+.footer{background:var(--surface);border-top:1px solid var(--border);padding-block:44px 28px;margin-top:64px}
+.footer p{color:var(--muted);font-size:var(--fs-14)}
+.footer-bottom{margin-top:28px;border-top:1px solid var(--border);padding-top:20px;display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px;font-size:var(--fs-14);color:var(--muted)}
+.totop{position:fixed;bottom:24px;left:24px;width:46px;height:46px;border-radius:50%;border:0;background:var(--primary);color:#fff;font-size:18px;cursor:pointer;box-shadow:0 12px 25px -8px rgba(0,0,0,.45);opacity:0;transform:translateY(16px);transition:.4s var(--ease);pointer-events:none}
+.totop.show{opacity:1;transform:none;pointer-events:auto}
+/* Content is visible by default; scroll reveal is only a light fade-in */
+.reveal{animation:rise .7s var(--ease) both}
+@keyframes rise{from{opacity:.001;transform:translateY(12px)}to{opacity:1;transform:none}}
+@keyframes pulse{0%{box-shadow:0 0 0 0 rgba(16,185,129,.5)}70%{box-shadow:0 0 0 8px rgba(16,185,129,0)}100%{box-shadow:0 0 0 0 rgba(16,185,129,0)}}
+@keyframes gradmove{0%{background-position:0% 50%}50%{background-position:100% 50%}100%{background-position:0% 50%}}
+@media (min-width:768px){
+  .site-title{font-size:clamp(26px,3.4vw,38px)}
+  .menu-toggle{display:grid}
+}
+@media (min-width:768px){ .grid{grid-template-columns:repeat(2,minmax(0,1fr))} }
+@media (max-width:767px){
+  .nav-links{display:none}
+  .nav-actions .btn-primary{display:none}
+  .fsize{display:none}
+}
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+  html.js .reveal{opacity:1;transform:none}
+}
+</style>
+</head>
+<body>
+<a href="#library" class="skip">رفتن به فایل‌ها</a>
+
+<header class="nav" id="nav">
+  <div class="container">
+    <a href="#" class="logo" aria-label="صفحه اصلی">
+      <span class="logo-mark" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l8 4v5c0 5-3.5 8-8 9-4.5-1-8-4-8-9V7l8-4z"/><path d="M9 12l2 2 4-4"/></svg></span>
+      <span>بهداشت محیط</span>
+    </a>
+    <ul class="nav-links">
+      <li><a href="#library">فایل‌ها</a></li>
+      <li><a href="#contact">تماس</a></li>
+    </ul>
+    <div class="nav-actions">
+      <button class="icon-btn" id="theme" aria-label="تغییر حالت روشن و تیره" title="تغییر حالت">
+        <svg class="theme-icon-light" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M21 12.8A9 9 0 1111.2 3a7 7 0 009.8 9.8z"/></svg>
+        <svg class="theme-icon-dark" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
+      </button>
+      <a href="#library" class="btn btn-primary btn-sm">مشاهده فایل‌ها</a>
+    </div>
+  </div>
+</header>
+
+<main>
+<section class="hero" style="background-image:linear-gradient(120deg,rgba(15,23,42,.88),rgba(79,70,229,.62)),url('hero-hospital.jpg')" role="img" aria-label="پرستار با لباس و کلاه استریل در راهرو بیمارستان">
+  <div class="container">
+    <div class="reveal hero-text">
+      <h1 class="site-title">معاونت درمان دانشگاه علوم پزشکی کردستان<br>مدیریت نظارت و اعتباربخشی امور درمان<br><span class="gradient-text">دستورالعمل، بخشنامه ها و آیین نامه های نیروی های تخصصی بالینی</span></h1>
+      <p class="lead">دستورالعمل‌ها، راهنماها، چک‌لیست‌ها و فایل‌های آموزشی بهداشت محیط را سریع پیدا کنید و مستقیم باز کنید.</p>
+      <div class="btn-group">
+        <a href="#library" class="btn btn-primary">ورود به فایل‌ها</a>
+        <a href="landing.html" class="btn btn-ghost">معرفی کتابخانه</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="trust" aria-label="آمار کتابخانه">
+  <div class="container">
+    <div class="trust-inner">
+      <div class="trust-stat reveal"><b data-count="26">26</b><span>موضوع اصلی</span></div>
+      <div class="trust-stat reveal"><b data-count="109">109</b><span>فایل آماده استفاده</span></div>
+      <div class="trust-stat reveal"><b data-count="5">5</b><span>نوع فایل: PDF، تصویر، HTML</span></div>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="library" aria-labelledby="lib-title">
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="eyebrow">کتابخانه</span>
+      <h2 id="lib-title" style="margin-top:10px">همه پوشه‌ها و فایل‌ها</h2>
+      <p class="lead">برای هر موضوع، پوشه جداگانه‌ای در نظر گرفته شده است.</p>
+    </div>
+    <div class="toolbar reveal">
+      <div class="search">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true" style="color:var(--muted)"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg>
+        <input id="q" type="search" placeholder="جستجوی نام فایل یا پوشه…" aria-label="جستجوی فایل">
+        <kbd>/</kbd>
+      </div>
+      <div class="chips" role="group" aria-label="فیلتر نوع فایل">
+        <button class="chip on" data-f="all">همه</button>
+        <button class="chip" data-f="pdf">PDF</button>
+        <button class="chip" data-f="jpg">تصویر</button>
+        <button class="chip" data-f="html">HTML</button>
+      </div>
+    </div>
+    <div id="none" class="none" role="status">موردی یافت نشد.</div>
+    <div class="grid">
+<details class='cat' open><summary><span class='cat-title'>فایل‌های عمومی</span><span class='cat-count'>5 فایل</span></summary><div class='files'>
+<a class='file' href='%D8%A7%D8%AC%D8%B1%D8%A7%DB%8C%DB%8C%20%D8%AA%D8%B9%D9%87%D8%AF%20%D8%AE%D8%AF%D9%85%D8%AA%20%D9%81%D8%A7%D8%B1%D8%BA%20%D8%A7%D9%84%D8%AA%D8%AD%D8%B5%DB%8C%D9%84%D8%A7%D9%86%20%D8%B1%D8%B4%D8%AA%D9%87%20%D9%87%D8%A7%DB%8C%20%D8%AA%D8%AE%D8%B5%D8%B5%DB%8C%20%D9%BE%D8%B2%D8%B4%DA%A9%DB%8C%20%D8%A8%D8%A7%D9%84%DB%8C%D9%86%DB%8C-%20%D8%B3%D8%A7%D9%84%201397.pdf' data-s='اجرایی تعهد خدمت فارغ التحصیلان رشته های تخصصی پزشکی بالینی- سال 1397.pdf'><span class='badge b-pdf'>pdf</span><span class='fname'>اجرایی تعهد خدمت فارغ التحصیلان رشته های تخصصی پزشکی بالینی- سال 1397.pdf</span><span class='fsize'>1.7 MB</span></a>
+<a class='file' href='%D8%A8%D8%AE%D8%B4%D9%86%D8%A7%D9%85%D9%87%20-%20%D9%85%D8%B4%D9%85%D9%88%D9%84%DB%8C%D9%86%20%D9%82%D8%A7%D9%86%D9%88%D9%86%20%D8%A8%D8%B1%D9%82%D8%B1%D8%A7%D8%B1%DB%8C%20%D8%B9%D8%AF%D8%A7%D9%84%D8%AA%20%D8%A2%D9%85%D9%88%D8%B2%D8%B4%DB%8C%20%D9%88%20%D9%82%D8%A7%D9%86%D9%88%D9%86%20%D8%AE%D8%AF%D9%85%D8%AA%20%D9%BE%D8%B2%D8%B4%DA%A9%D8%A7%D9%86%20%D9%88%20%D9%BE%DB%8C%D8%B1%D8%A7%D9%BE%D8%B2%D8%B4%DA%A9%D8%A7%D9%86.pdf' data-s='بخشنامه - مشمولین قانون برقراری عدالت آموزشی و قانون خدمت پزشکان و پیراپزشکان.pdf'><span class='badge b-pdf'>pdf</span><span class='fname'>بخشنامه - مشمولین قانون برقراری عدالت آموزشی و قانون خدمت پزشکان و پیراپزشکان.pdf</span><span class='fsize'>138 KB</span></a>
+<a class='file' href='%D8%A8%D8%AE%D8%B4%D9%86%D8%A7%D9%85%D9%87-%20%D9%84%D8%B2%D9%88%D9%85%20%D8%B1%D8%B9%D8%A7%DB%8C%D8%AA%20%D9%82%D9%88%D8%A7%D9%86%DB%8C%D9%86%20%D8%8C%20%D8%AF%D8%B3%D8%AA%D9%88%D8%B1%D8%A7%D9%84%D8%B9%D9%85%D9%84%20%D9%87%D8%A7%20%D9%88%20%D8%A8%D8%AE%D8%B4%D9%86%D8%A7%D9%85%D9%87%20%D9%87%D8%A7%20%D8%AC%D9%87%D8%AA%20%D9%BE%D8%B2%D8%B4%DA%A9%D8%A7%D9%86%20%D9%85%D8%AA%D8%AE%D8%B5%D8%B5%20%D9%85%D8%AA%D8%B9%D9%87%D8%AF%20%D8%AE%D8%AF%D9%85%D8%AA.pdf' data-s='بخشنامه- لزوم رعایت قوانین ، دستورالعمل ها و بخشنامه ها جهت پزشکان متخصص متعهد خدمت.pdf'><span class='badge b-pdf'>pdf</span><span class='fname'>بخشنامه- لزوم رعایت قوانین ، دستورالعمل ها و بخشنامه ها جهت پزشکان متخصص متعهد خدمت.pdf</span><span class='fsize'>154 KB</span></a>
+<a class='file' href='%D8%B4%DB%8C%D9%88%D9%87%20%D9%86%D8%A7%D9%85%D9%87%20%D9%BE%D8%B0%DB%8C%D8%B1%D8%B4%20%D9%86%DB%8C%D8%B1%D9%88%D9%87%D8%A7%DB%8C%20%D8%A8%D9%88%D9%85%DB%8C.pdf' data-s='شیوه نامه پذیرش نیروهای بومی.pdf'><span class='badge b-pdf'>pdf</span><span class='fname'>شیوه نامه پذیرش نیروهای بومی.pdf</span><span class='fsize'>228 KB</span></a>
+<a class='file' href='%D9%85%D9%88%D8%B8%D9%81%DB%8C%20%D9%BE%D8%B2%D8%B4%DA%A9%D8%A7%D9%86.jpg' data-s='موظفی پزشکان.jpg'><span class='badge b-img'>jpg</span><span class='fname'>موظفی پزشکان.jpg</span><span class='fsize'>95 KB</span></a>
+</div></details>
+<details class='cat' open><summary><span class='cat-title'>آرای دیوان عدالت اداری</span><span class='cat-count'>11 فایل</span></summary><div class='files'>
+<a class='file' href='%D8%A2%D8%B1%D8%A7%DB%8C%20%D8%AF%DB%8C%D9%88%D8%A7%D9%86%20%D8%B9%D8%AF%D8%A7%D9%84%D8%AA%20%D8%A7%D8%AF%D8%A7%D8%B1%DB%8C/%D8%A8%D8%AE%D8%B4%D9%86%D8%A7%D9%85%D9%87-%20%D8%A7%D8%A8%D9%84%D8%A7%D8%BA%20%D8%B1%D8%A7%DB%8C%20%D8%AF%DB%8C%D9%88%D8%A7%D9%86%20%D8%B9%D8%AF%D8%A7%D9%84%D8%AA%20%D8%A7%D8%AF%D8%B1%D8%A7%DB%8C%20%D8%AF%D8%B1%20%D8%AE%D8%B5%D9%88%D8%B5%20%D8%AA%D8%B9%D9%87%D8%AF%D8%A7%D8%AA%20%D8%AF%D8%A7%D9%86%D8%B4%20%D8%A2%D9%85%D9%88%D8%AE%D8%AA%DA%AF%D8%A7%D9%86/140531100001983680_0.pdf' data-s='140531100001983680_0.pdf آرای دیوان عدالت اداری'><span class='badge b-pdf'>pdf</span><span class='fname'>140531100001983680_0.pdf</span><span class='fsize'>123 KB</span></a>
+<a class='file' href='%D8%A2%D8%B1%D8%A7%DB%8C%20%D8%AF%DB%8C%D9%88%D8%A7%D9%86%20%D8%B9%D8%AF%D8%A7%D9%84%D8%AA%20%D8%A7%D8%AF%D8%A7%D8%B1%DB%8C/%D8%A8%D8%AE%D8%B4%D9%86%D8%A7%D9%85%D9%87-%20%D8%A7%D8%A8%D9%84%D8%A7%D8%BA%20%D8%B1%D8%A7%DB%8C%20%D8%AF%DB%8C%D9%88%D8%A7%D9%86%20%D8%B9%D8%AF%D8%A7%D9%84%D8%AA%20%D8%A7%D8%AF%D8%B1%D8%A7%DB%8C%20%D8%AF%D8%B1%20%D8%AE%D8%B5%D9%88%D8%B5%20%D8%AA%D8%B9%D9%87%D8%AF%D8%A7%D8%AA%20%D8%AF%D8%A7%D9%86%D8%B4%20%D8%A2%D9%85%D9%88%D8%AE%D8%AA%DA%AF%D8%A7%D9%86/140531100001983680.pdf' data-s='140531100001983680.pdf آرای دیوان عدالت اداری'><span class='badge b-pdf'>pdf</span><span class='fname'>140531100001983680.pdf</span><span class='fsize'>106 KB</span></a>
+<a class='file' href='%D8%A2%D8%B1%D8%A7%DB%8C%20%D8%AF%DB%8C%D9%88%D8%A7%D9%86%20%D8%B9%D8%AF%D8%A7%D9%84%D8%AA%20%D8%A7%D8%AF%D8%A7%D8%B1%DB%8C/%D8%A7%D8%A8%D8%B7%D8%A7%D9%84%20%D8%AA%D8%A8%D8%B5%D8%B1%D9%87%20%284%29%20%D9%85%D8%A7%D8%AF%D9%87%20%2831%29%20%D8%A2%D8%A6%DB%8C%D9%86%20%D9%86%D8%A7%D9%85%D9%87%20%D8%A7%D8%AF%D8%A7%D8%B1%DB%8C%20%D8%A7%D8%B3%D8%AA%D8%AE%D8%AF%D8%A7%D9%85%DB%8C%20%D8%BA%DB%8C%D8%B1%20%D9%87%DB%8C%D8%A7%D8%AA%20%D8%B9%D9%84%D9%85%DB%8C/18589_attachments-yikdqbwi.zip' data-s='18589_attachments-yikdqbwi.zip آرای دیوان عدالت اداری'><span class='badge b-pdf'>zip</span><span class='fname'>18589_attachments-yikdqbwi.zip</span><span class='fsize'>959 KB</span></a>
+<a class='file' href='%D8%A2%D8%B1%D8%A7%DB%8C%20%D8%AF%DB%8C%D9%88%D8%A7%D9%86%20%D8%B9%D8%AF%D8%A7%D9%84%D8%AA%20%D8%A7%D8%AF%D8%A7%D8%B1%DB%8C/%D8%A7%D8%A8%D8%B7%D8%A7%D9%84%20%D8%AA%D8%A8%D8%B5%D8%B1%D9%87%20%284%29%20%D9%85%D8%A7%D8%AF%D9%87%20%2831%29%20%D8%A2%D8%A6%DB%8C%D9%86%20%D9%86%D8%A7%D9%85%D9%87%20%D8%A7%D8%AF%D8%A7%D8%B1%DB%8C%20%D8%A7%D8%B3%D8%AA%D8%AE%D8%AF%D8%A7%D9%85%DB%8C%20%D8%BA%DB%8C%D8%B1%20%D9%87%DB%8C%D8%A7%D8%AA%20%D8%B9%D9%84%D9%85%DB%8C/18589_File_0410e9994bcc429397b1a08a5fe940b7-67185433.pdf' data-s='18589_File_0410e9994bcc429397b1a08a5fe940b7-67185433.pdf آرای دیوان عدالت اداری'><span class='badge b-pdf'>pdf</span><span class='fname'>18589_File_0410e9994bcc429397b1a08a5fe940b7-67185433.pdf</span><span class='fsize'>165 KB</span></a>
+<a class='file' href='%D8%A2%D8%B1%D8%A7%DB%8C%20%D8%AF%DB%8C%D9%88%D8%A7%D9%86%20%D8%B9%D8%AF%D8%A7%D9%84%D8%AA%20%D8%A7%D8%AF%D8%A7%D8%B1%DB%8C/%D8%A7%D8%A8%D8%B7%D8%A7%D9%84%20%D8%AA%D8%A8%D8%B5%D8%B1%D9%87%20%284%29%20%D9%85%D8%A7%D8%AF%D9%87%20%2831%29%20%D8%A2%D8%A6%DB%8C%D9%86%20%D9%86%D8%A7%D9%85%D9%87%20%D8%A7%D8%AF%D8%A7%D8%B1%DB%8C%20%D8%A7%D8%B3%D8%AA%D8%AE%D8%AF%D8%A7%D9%85%DB%8C%20%D8%BA%DB%8C%D8%B1%20%D9%87%DB%8C%D8%A7%D8%AA%20%D8%B9%D9%84%D9%85%DB%8C/18589_File_1777405699d94e4c8b97422c9d9c0b0b-06647526.pdf' data-s='18589_File_1777405699d94e4c8b97422c9d9c0b0b-06647526.pdf آرای دیوان عدالت اداری'><span class='badge b-pdf'>pdf</span><span class='fname'>18589_File_1777405699d94e4c8b97422c9d9c0b0b-06647526.pdf</span><span class='fsize'>126 KB</span></a>
+<a class='file' href='%D8%A2%D8%B1%D8%A7%DB%8C%20%D8%AF%DB%8C%D9%88%D8%A7%D9%86%20%D8%B9%D8%AF%D8%A7%D9%84%D8%AA%20%D8%A7%D8%AF%D8%A7%D8%B1%DB%8C/%D8%A8%D8%AE%D8%B4%D9%86%D8%A7%D9%85%D9%87-%20%D8%A7%D8%A8%D9%84%D8%A7%D8%BA%20%D8%B1%D8%A7%DB%8C%20%D8%AF%DB%8C%D9%88%D8%A7%D9%86%20%D8%B9%D8%AF%D8%A7%D9%84%D8%AA%20%D8%A7%D8%AF%D8%B1%D8%A7%DB%8C%20%D8%AF%D8%B1%20%D8%AE%D8%B5%D9%88%D8%B5%20%D8%AA%D8%B9%D9%87%D8%AF%D8%A7%D8%AA%20%D8%AF%D8%A7%D9%86%D8%B4%20%D8%A2%D9%85%D9%88%D8%AE%D8%AA%DA%AF%D8%A7%D9%86/65273f22-3124-40aa-b682-a386da9860b0.pdf' data-s='65273f22-3124-40aa-b682-a386da9860b0.pdf آرای دیوان عدالت اداری'><span class='badge b-pdf'>pdf</span><span class='fname'>65273f22-3124-40aa-b682-a386da9860b0.pdf</span><span class='fsize'>345 KB</span></a>
+<a class='file' href='%D8%A2%D8%B1%D8%A7%DB%8C%20%D8%AF%DB%8C%D9%88%D8%A7%D9%86%20%D8%B9%D8%AF%D8%A7%D9%84%D8%AA%20%D8%A7%D8%AF%D8%A7%D8%B1%DB%8C/%D8%A8%D8%AE%D8%B4%D9%86%D8%A7%D9%85%D9%87-%20%D8%A7%D8%A8%D9%84%D8%A7%D8%BA%20%D8%B1%D8%A7%DB%8C%20%D8%AF%DB%8C%D9%88%D8%A7%D9%86%20%D8%B9%D8%AF%D8%A7%D9%84%D8%AA%20%D8%A7%D8%AF%D8%B1%D8%A7%DB%8C%20%D8%AF%D8%B1%20%D8%AE%D8%B5%D9%88%D8%B5%20%D8%AA%D8%B9%D9%87%D8%AF%D8%A7%D8%AA%20%D8%AF%D8%A7%D9%86%D8%B4%20%D8%A2%D9%85%D9%88%D8%AE%D8%AA%DA%AF%D8%A7%D9%86/89a5f265-bbe4-4618-b15f-190e87755fb7.pdf' data-s='89a5f265-bbe4-4618-b15f-190e87755fb7.pdf آرای دیوان عدالت اداری'><span class='badge b-pdf'>pdf</span><span class='fname'>89a5f265-bbe4-4618-b15f-190e87755fb7.pdf</span><span class='fsize'>111 KB</span></a>
+<a class='file' href='%D8%A2%D8%B1%D8%A7%DB%8C%20%D8%AF%DB%8C%D9%88%D8%A7%D9%86%20%D8%B9%D8%AF%D8%A7%D9%84%D8%AA%20%D8%A7%D8%AF%D8%A7%D8%B1%DB%8C/%D8%A8%D8%AE%D8%B4%D9%86%D8%A7%D9%85%D9%87-%20%D8%A7%D8%A8%D9%84%D8%A7%D8%BA%20%D8%B1%D8%A7%DB%8C%20%D8%AF%DB%8C%D9%88%D8%A7%D9%86%20%D8%B9%D8%AF%D8%A7%D9%84%D8%AA%20%D8%A7%D8%AF%D8%B1%D8%A7%DB%8C%20%D8%AF%D8%B1%20%D8%AE%D8%B5%D9%88%D8%B5%20%D8%AA%D8%B9%D9%87%D8%AF%D8%A7%D8%AA%20%D8%AF%D8%A7%D9%86%D8%B4%20%D8%A2%D9%85%D9%88%D8%AE%D8%AA%DA%AF%D8%A7%D9%86/d5a6705b-d1b8-415f-a491-f547b96c7aaf.pdf' data-s='d5a6705b-d1b8-415f-a491-f547b96c7aaf.pdf آرای دیوان عدالت اداری'><span class='badge b-pdf'>pdf</span><span class='fname'>d5a6705b-d1b8-415f-a491-f547b96c7aaf.pdf</span><span class='fsize'>328 KB</span></a>
+<a class='file' href='%D8%A2%D8%B1%D8%A7%DB%8C%20%D8%AF%DB%8C%D9%88%D8%A7%D9%86%20%D8%B9%D8%AF%D8%A7%D9%84%D8%AA%20%D8%A7%D8%AF%D8%A7%D8%B1%DB%8C/%D8%A8%D8%AE%D8%B4%D9%86%D8%A7%D9%85%D9%87-%20%D8%A7%D8%A8%D9%84%D8%A7%D8%BA%20%D8%B1%D8%A7%DB%8C%20%D8%AF%DB%8C%D9%88%D8%A7%D9%86%20%D8%B9%D8%AF%D8%A7%D9%84%D8%AA%20%D8%A7%D8%AF%D8%B1%D8%A7%DB%8C%20%D8%AF%D8%B1%20%D8%AE%D8%B5%D9%88%D8%B5%20%D8%AA%D8%B9%D9%87%D8%AF%D8%A7%D8%AA%20%D8%AF%D8%A7%D9%86%D8%B4%20%D8%A2%D9%85%D9%88%D8%AE%D8%AA%DA%AF%D8%A7%D9%86/%D8%AF%D8%A7%D8%AF%D9%86%D8%A7%D9%85%D9%87%20%D8%B4%20%20140531390000547215.pdf' data-s='دادنامه ش  140531390000547215.pdf آرای دیوان عدالت اداری'><span class='badge b-pdf'>pdf</span><span class='fname'>دادنامه ش  140531390000547215.pdf</span><span class='fsize'>123 KB</span></a>
+<a class='file' href='%D8%A2%D8%B1%D8%A7%DB%8C%20%D8%AF%DB%8C%D9%88%D8%A7%D9%86%20%D8%B9%D8%AF%D8%A7%D9%84%D8%AA%20%D8%A7%D8%AF%D8%A7%D8%B1%DB%8C/%D8%A8%D8%AE%D8%B4%D9%86%D8%A7%D9%85%D9%87-%20%D8%A7%D8%A8%D9%84%D8%A7%D8%BA%20%D8%B1%D8%A7%DB%8C%20%D8%AF%DB%8C%D9%88%D8%A7%D9%86%20%D8%B9%D8%AF%D8%A7%D9%84%D8%AA%20%D8%A7%D8%AF%D8%B1%D8%A7%DB%8C%20%D8%AF%D8%B1%20%D8%AE%D8%B5%D9%88%D8%B5%20%D8%AA%D8%B9%D9%87%D8%AF%D8%A7%D8%AA%20%D8%AF%D8%A7%D9%86%D8%B4%20%D8%A2%D9%85%D9%88%D8%AE%D8%AA%DA%AF%D8%A7%D9%86/%D8%B4%D9%88%D8%B1%D8%A7%DB%8C%20%D8%B9%D8%A7%D9%84%DB%8C%20%D8%A7%D9%86%D9%82%D9%84%D8%A7%D8%A8%20%D9%81%D8%B1%D9%87%D9%86%DA%AF%DB%8C.pdf' data-s='شورای عالی انقلاب فرهنگی.pdf آرای دیوان عدالت اداری'><span class='badge b-pdf'>pdf</span><span class='fname'>شورای عالی انقلاب فرهنگی.pdf</span><span class='fsize'>149 KB</span></a>
+<a class='file' href='%D8%A2%D8%B1%D8%A7%DB%8C%20%D8%AF%DB%8C%D9%88%D8%A7%D9%86%20%D8%B9%D8%AF%D8%A7%D9%84%D8%AA%20%D8%A7%D8%AF%D8%A7%D8%B1%DB%8C/%D8%B7%D8%B1%D8%AD%20%D8%AF%D8%B9%D9%88%D8%A7%20%D9%82%D8%A7%D9%86%D9%88%D9%86%20%D8%A8%D8%B1%D9%82%D8%B1%D8%A7%D8%B1%DB%8C%20%D8%B9%D8%AF%D8%A7%D9%84%D8%AA%20%D8%A7%D8%AF%D8%A7%D8%B1%DB%8C-%D8%AA%D8%B9%DB%8C%DB%8C%D9%86%20%D8%B6%D9%88%D8%A7%D8%A8%D8%B7%20%D9%81%D8%B9%D8%A7%D9%84%DB%8C%D8%AA%20%D8%A7%D9%86%D8%AA%D9%81%D8%A7%D8%B9%DB%8C%20%D9%85%D8%B7%D8%A8%20%D9%88%20%D8%AF%D8%A7%D8%B1%D9%88%D8%AE%D8%A7%D9%86%D9%87-%D8%A8%D8%AE%D8%B4%D9%86%D8%A7%D9%85%D9%87.pdf' data-s='طرح دعوا قانون برقراری عدالت اداری-تعیین ضوابط فعالیت انتفاعی مطب و داروخانه-بخشنامه.pdf آرای دیوان عدالت اداری'><span class='badge b-pdf'>pdf</span><span class='fname'>طرح دعوا قانون برقراری عدالت اداری-تعیین ضوابط فعالیت انتفاعی مطب و داروخانه-بخشنامه.pdf</span><span class='fsize'>132 KB</span></a>
+</div></details>
+<details class='cat' open><summary><span class='cat-title'>بازنشستگی</span><span class='cat-count'>1 فایل</span></summary><div class='files'>
+<a class='file' href='%D8%A8%D8%A7%D8%B2%D9%86%D8%B4%D8%B3%D8%AA%DA%AF%DB%8C/%D8%A8%D8%A7%D8%B2%D9%86%D8%B4%D8%B3%D8%AA%DA%AF%DB%8C%20%D8%A7%D8%B9%D8%B6%D8%A7%DB%8C%20%D9%87%DB%8C%D8%A7%D8%AA%20%D8%B9%D9%84%D9%85%DB%8C.pdf' data-s='بازنشستگی اعضای هیات علمی.pdf بازنشستگی'><span class='badge b-pdf'>pdf</span><span class='fname'>بازنشستگی اعضای هیات علمی.pdf</span><span class='fsize'>372 KB</span></a>
+</div></details>
+<details class='cat' open><summary><span class='cat-title'>بکارگیری بازنشستگان</span><span class='cat-count'>7 فایل</span></summary><div class='files'>
+<a class='file' href='%D8%A8%DA%A9%D8%A7%D8%B1%DA%AF%DB%8C%D8%B1%DB%8C%20%D8%A8%D8%A7%D8%B2%D9%86%D8%B4%D8%B3%D8%AA%DA%AF%D8%A7%D9%86/_%D9%85%D8%B5%D9%88%D8%A8%D9%87%20%DA%A9%D9%85%DB%8C%D8%B3%DB%8C%D9%88%D9%86.pdf' data-s='_مصوبه کمیسیون.pdf بکارگیری بازنشستگان'><span class='badge b-pdf'>pdf</span><span class='fname'>_مصوبه کمیسیون.pdf</span><span class='fsize'>271 KB</span></a>
+<a class='file' href='%D8%A8%DA%A9%D8%A7%D8%B1%DA%AF%DB%8C%D8%B1%DB%8C%20%D8%A8%D8%A7%D8%B2%D9%86%D8%B4%D8%B3%D8%AA%DA%AF%D8%A7%D9%86/163911_%D9%82%D8%A7%D9%86%D9%88%D9%86%20%D9%85%D9%85%D9%86%D9%88%D8%B9%DB%8C%D8%AA%20%D8%A8%DA%A9%D8%A7%D8%B1%DA%AF%DB%8C%D8%B1%DB%8C%20%D8%A8%D8%A7%D8%B2%D9%86%D8%B4%D8%B3%D8%AA%DA%AF%D8%A7%D9%86.pdf' data-s='163911_قانون ممنوعیت بکارگیری بازنشستگان.pdf بکارگیری بازنشستگان'><span class='badge b-pdf'>pdf</span><span class='fname'>163911_قانون ممنوعیت بکارگیری بازنشستگان.pdf</span><span class='fsize'>77 KB</span></a>
+<a class='file' href='%D8%A8%DA%A9%D8%A7%D8%B1%DA%AF%DB%8C%D8%B1%DB%8C%20%D8%A8%D8%A7%D8%B2%D9%86%D8%B4%D8%B3%D8%AA%DA%AF%D8%A7%D9%86/163911_%D9%85%D8%A7%D8%AF%D9%87%2093%20%D8%A2%DB%8C%DB%8C%D9%86%20%D9%86%D8%A7%D9%85%D9%87%20%D8%A7%D8%AF%D8%A7%D8%B1%DB%8C%20%D8%A7%D8%B3%D8%AA%D8%AE%D8%AF%D8%A7%D9%85%20%DA%A9%D8%A7%D8%B1%DA%A9%D9%86%D8%A7%D9%86%20%D8%BA%DB%8C%D8%B1%20%D9%87%DB%8C%D8%A7%D8%AA%20%D8%B9%D9%84%D9%85%DB%8C.jpg' data-s='163911_ماده 93 آیین نامه اداری استخدام کارکنان غیر هیات علمی.jpg بکارگیری بازنشستگان'><span class='badge b-img'>jpg</span><span class='fname'>163911_ماده 93 آیین نامه اداری استخدام کارکنان غیر هیات علمی.jpg</span><span class='fsize'>112 KB</span></a>
+<a class='file' href='%D8%A8%DA%A9%D8%A7%D8%B1%DA%AF%DB%8C%D8%B1%DB%8C%20%D8%A8%D8%A7%D8%B2%D9%86%D8%B4%D8%B3%D8%AA%DA%AF%D8%A7%D9%86/171131_7451148162_A4_Setad.docx' data-s='171131_7451148162_A4_Setad.docx بکارگیری بازنشستگان'><span class='badge b-doc'>docx</span><span class='fname'>171131_7451148162_A4_Setad.docx</span><span class='fsize'>81 KB</span></a>
+<a class='file' href='%D8%A8%DA%A9%D8%A7%D8%B1%DA%AF%DB%8C%D8%B1%DB%8C%20%D8%A8%D8%A7%D8%B2%D9%86%D8%B4%D8%B3%D8%AA%DA%AF%D8%A7%D9%86/171131_7451A4_Setad.docx' data-s='171131_7451A4_Setad.docx بکارگیری بازنشستگان'><span class='badge b-doc'>docx</span><span class='fname'>171131_7451A4_Setad.docx</span><span class='fsize'>434 KB</span></a>
+<a class='file' href='%D8%A8%DA%A9%D8%A7%D8%B1%DA%AF%DB%8C%D8%B1%DB%8C%20%D8%A8%D8%A7%D8%B2%D9%86%D8%B4%D8%B3%D8%AA%DA%AF%D8%A7%D9%86/706cb4ee-9ae7-4cbc-8465-c2282ff4d64e.pdf' data-s='706cb4ee-9ae7-4cbc-8465-c2282ff4d64e.pdf بکارگیری بازنشستگان'><span class='badge b-pdf'>pdf</span><span class='fname'>706cb4ee-9ae7-4cbc-8465-c2282ff4d64e.pdf</span><span class='fsize'>192 KB</span></a>
+<a class='file' href='%D8%A8%DA%A9%D8%A7%D8%B1%DA%AF%DB%8C%D8%B1%DB%8C%20%D8%A8%D8%A7%D8%B2%D9%86%D8%B4%D8%B3%D8%AA%DA%AF%D8%A7%D9%86/%D9%85%D8%B5%D9%88%D8%A8%D9%87%20%DA%A9%D9%85%DB%8C%D8%B3%D9%88%D9%86%20%D8%AA%D8%B9%D9%87%D8%AF%D8%A7%D8%AA%20%D9%88%D8%B2%D8%A7%D8%B1%D8%AA%20%D9%85%D8%AA%D8%A8%D9%88%D8%B9%20%D8%AF%D8%B1%20%D8%AE%D8%B5%D9%88%D8%B5%20%D8%A8%DA%A9%D8%A7%D8%B1%DA%AF%DB%8C%D8%B1%DB%8C%20%D8%A8%D8%A7%D8%B2%D9%86%D8%B4%D8%B3%D8%AA%DA%AF%D8%A7%D9%86%20%D9%85%D8%AA%D8%B9%D9%87%D8%AF%20%D8%AE%D8%AF%D9%85%D8%AA%20%D8%AA%D8%AE%D8%B5%D8%B5.jpg' data-s='مصوبه کمیسون تعهدات وزارت متبوع در خصوص بکارگیری بازنشستگان متعهد خدمت تخصص.jpg بکارگیری بازنشستگان'><span class='badge b-img'>jpg</span><span class='fname'>مصوبه کمیسون تعهدات وزارت متبوع در خصوص بکارگیری بازنشستگان متعهد خدمت تخصص.jpg</span><span class='fsize'>197 KB</span></a>
+</div></details>
+<details class='cat' open><summary><span class='cat-title'>تاسیس مطب</span><span class='cat-count'>3 فایل</span></summary><div class='files'>
+<a class='file' href='%D8%AA%D8%A7%D8%B3%DB%8C%D8%B3%20%D9%85%D8%B7%D8%A8/%D8%B5%D8%AF%D9%88%D8%B1%20%D9%BE%D8%B1%D9%88%D8%A7%D9%86%D9%87%20%D9%85%D8%B7%D8%A8%20%D8%A8%D8%B1%D8%A7%DB%8C%20%D9%BE%D8%B2%D8%B4%DA%A9%D8%A7%D9%86%20%D9%81%D8%B9%D8%A7%D9%84%20%D8%AF%D8%B1%20%D8%A7%D8%B1%DA%AF%D8%A7%D9%86%20%D9%87%D8%A7%DB%8C%20%D9%86%D8%B8%D8%A7%D9%85%DB%8C%20%D9%88%20%D8%B9%D9%85%D9%88%D9%85%DB%8C%20%D8%BA%DB%8C%D8%B1%20%D8%AF%D9%88%D9%84%D8%AA%DB%8C.doc' data-s='صدور پروانه مطب برای پزشکان فعال در ارگان های نظامی و عمومی غیر دولتی.doc تاسیس مطب'><span class='badge b-doc'>doc</span><span class='fname'>صدور پروانه مطب برای پزشکان فعال در ارگان های نظامی و عمومی غیر دولتی.doc</span><span class='fsize'>34 KB</span></a>
+<a class='file' href='%D8%AA%D8%A7%D8%B3%DB%8C%D8%B3%20%D9%85%D8%B7%D8%A8/%D9%85%D8%B7%D8%A8%20%D8%B6%D8%B1%DB%8C%D8%A8%20%DA%A9%D8%A7.pdf' data-s='مطب ضریب کا.pdf تاسیس مطب'><span class='badge b-pdf'>pdf</span><span class='fname'>مطب ضریب کا.pdf</span><span class='fsize'>428 KB</span></a>
+<a class='file' href='%D8%AA%D8%A7%D8%B3%DB%8C%D8%B3%20%D9%85%D8%B7%D8%A8/%D9%86%D8%AD%D9%88%D9%87%20%D9%81%D8%B9%D8%A7%D9%84%DB%8C%D8%AA%20%D8%AF%D8%B3%D8%AA%DB%8C%D8%A7%D8%B1%D8%A7%D9%86%20%D9%88%20%D9%85%D8%AA%D8%AE%D8%B5%D8%B5%DB%8C%D9%86%20%D8%AF%D9%86%D8%AF%D8%A7%D9%86%E2%80%8C%D9%BE%D8%B2%D8%B4%DA%A9%DB%8C.pdf' data-s='نحوه فعالیت دستیاران و متخصصین دندان‌پزشکی.pdf تاسیس مطب'><span class='badge b-pdf'>pdf</span><span class='fname'>نحوه فعالیت دستیاران و متخصصین دندان‌پزشکی.pdf</span><span class='fsize'>124 KB</span></a>
+</div></details>
+<details class='cat' open><summary><span class='cat-title'>تعرفه</span><span class='cat-count'>1 فایل</span></summary><div class='files'>
+<a class='file' href='%D8%AA%D8%B9%D8%B1%D9%81%D9%87/%D9%86%D8%B8%D8%A7%D8%B1%D8%AA%20%D8%A8%D8%B1%20%D8%AA%D8%B9%D8%B1%D9%81%D9%87.pdf' data-s='نظارت بر تعرفه.pdf تعرفه'><span class='badge b-pdf'>pdf</span><span class='fname'>نظارت بر تعرفه.pdf</span><span class='fsize'>167 KB</span></a>
+</div></details>
+<details class='cat' open><summary><span class='cat-title'>تعهدات رشته طب سنتی و داروسازی سنتی</span><span class='cat-count'>1 فایل</span></summary><div class='files'>
+<a class='file' href='%D8%AA%D8%B9%D9%87%D8%AF%D8%A7%D8%AA%20%D8%B1%D8%B4%D8%AA%D9%87%20%D8%B7%D8%A8%20%D8%B3%D9%86%D8%AA%DB%8C%20%D9%88%20%D8%AF%D8%A7%D8%B1%D9%88%D8%B3%D8%A7%D8%B2%DB%8C%20%D8%B3%D9%86%D8%AA%DB%8C/%D8%AA%D8%B9%D9%87%D8%AF%D8%A7%D8%AA%20%D8%B1%D8%B4%D8%AA%D9%87%20%D8%B7%D8%A8%20%D8%B3%D9%86%D8%AA%DB%8C%20%D9%88%20%D8%AF%D8%A7%D8%B1%D9%88%D8%B3%D8%A7%D8%B1%DB%8C%20%D8%B3%D9%86%D8%AA%DB%8C.pdf' data-s='تعهدات رشته طب سنتی و داروساری سنتی.pdf تعهدات رشته طب سنتی و داروسازی سنتی'><span class='badge b-pdf'>pdf</span><span class='fname'>تعهدات رشته طب سنتی و داروساری سنتی.pdf</span><span class='fsize'>62 KB</span></a>
+</div></details>
+<details class='cat' open><summary><span class='cat-title'>تعهدات متخصصین دندانپزشکی</span><span class='cat-count'>16 فایل</span></summary><div class='files'>
+<a class='file' href='%D8%AA%D8%B9%D9%87%D8%AF%D8%A7%D8%AA%20%D9%85%D8%AA%D8%AE%D8%B5%D8%B5%DB%8C%D9%86%20%D8%AF%D9%86%D8%AF%D8%A7%D9%86%D9%BE%D8%B2%D8%B4%DA%A9%DB%8C/New%20folder/14691_%D9%85%D8%B5%D9%88%D8%A8%D8%A7%D8%AA%20%D9%86%D8%B4%D8%AA43%20%D8%B4%D9%88%20%281%29/1.jpg' data-s='1.jpg تعهدات متخصصین دندانپزشکی'><span class='badge b-img'>jpg</span><span class='fname'>1.jpg</span><span class='fsize'>115 KB</span></a>
+<a class='file' href='%D8%AA%D8%B9%D9%87%D8%AF%D8%A7%D8%AA%20%D9%85%D8%AA%D8%AE%D8%B5%D8%B5%DB%8C%D9%86%20%D8%AF%D9%86%D8%AF%D8%A7%D9%86%D9%BE%D8%B2%D8%B4%DA%A9%DB%8C/New%20folder/14691_File_b2b560319f6f46188d6a91f8320014cf-74960423.pdf' data-s='14691_File_b2b560319f6f46188d6a91f8320014cf-74960423.pdf تعهدات متخصصین دندانپزشکی'><span class='badge b-pdf'>pdf</span><span class='fname'>14691_File_b2b560319f6f46188d6a91f8320014cf-74960423.pdf</span><span class='fsize'>140 KB</span></a>
+<a class='file' href='%D8%AA%D8%B9%D9%87%D8%AF%D8%A7%D8%AA%20%D9%85%D8%AA%D8%AE%D8%B5%D8%B5%DB%8C%D9%86%20%D8%AF%D9%86%D8%AF%D8%A7%D9%86%D9%BE%D8%B2%D8%B4%DA%A9%DB%8C/148917_N%2157751101.jpg' data-s='148917_N!57751101.jpg تعهدات متخصصین دندانپزشکی'><span class='badge b-img'>jpg</span><span class='fname'>148917_N!57751101.jpg</span><span class='fsize'>172 KB</span></a>
+<a class='file' href='%D8%AA%D8%B9%D9%87%D8%AF%D8%A7%D8%AA%20%D9%85%D8%AA%D8%AE%D8%B5%D8%B5%DB%8C%D9%86%20%D8%AF%D9%86%D8%AF%D8%A7%D9%86%D9%BE%D8%B2%D8%B4%DA%A9%DB%8C/148917_N%2159714907.jpg' data-s='148917_N!59714907.jpg تعهدات متخصصین دندانپزشکی'><span class='badge b-img'>jpg</span><span class='fname'>148917_N!59714907.jpg</span><span class='fsize'>171 KB</span></a>
+<a class='file' href='%D8%AA%D8%B9%D9%87%D8%AF%D8%A7%D8%AA%20%D9%85%D8%AA%D8%AE%D8%B5%D8%B5%DB%8C%D9%86%20%D8%AF%D9%86%D8%AF%D8%A7%D9%86%D9%BE%D8%B2%D8%B4%DA%A9%DB%8C/148917_N%2168409365.jpg' data-s='148917_N!68409365.jpg تعهدات متخصصین دندانپزشکی'><span class='badge b-img'>jpg</span><span class='fname'>148917_N!68409365.jpg</span><span class='fsize'>182 KB</span></a>
+<a class='file' href='%D8%AA%D8%B9%D9%87%D8%AF%D8%A7%D8%AA%20%D9%85%D8%AA%D8%AE%D8%B5%D8%B5%DB%8C%D9%86%20%D8%AF%D9%86%D8%AF%D8%A7%D9%86%D9%BE%D8%B2%D8%B4%DA%A9%DB%8C/%D8%B1%D8%A7%D9%87%D9%86%D9%85%D8%A7%DB%8C%20%D8%AA%D8%B9%D9%87%D8%AF%D8%A7%D8%AA%20%D9%85%D8%AA%D8%AE%D8%B5%D8%B5%DB%8C%D9%86%20%D8%AF%D9%86%D8%AF%D8%A7%D9%86%D9%BE%D8%B2%D8%B4%DA%A9%DB%8C/195029_File_8f85aadb579e43c59126f584d36c2bc3-69133848.pdf' data-s='195029_File_8f85aadb579e43c59126f584d36c2bc3-69133848.pdf تعهدات متخصصین دندانپزشکی'><span class='badge b-pdf'>pdf</span><span class='fname'>195029_File_8f85aadb579e43c59126f584d36c2bc3-69133848.pdf</span><span class='fsize'>150 KB</span></a>
+<a class='file' href='%D8%AA%D8%B9%D9%87%D8%AF%D8%A7%D8%AA%20%D9%85%D8%AA%D8%AE%D8%B5%D8%B5%DB%8C%D9%86%20%D8%AF%D9%86%D8%AF%D8%A7%D9%86%D9%BE%D8%B2%D8%B4%DA%A9%DB%8C/New%20folder/14691_%D9%85%D8%B5%D9%88%D8%A8%D8%A7%D8%AA%20%D9%86%D8%B4%D8%AA43%20%D8%B4%D9%88%20%281%29/2.jpg' data-s='2.jpg تعهدات متخصصین دندانپزشکی'><span class='badge b-img'>jpg</span><span class='fname'>2.jpg</span><span class='fsize'>92 KB</span></a>
+<a class='file' href='%D8%AA%D8%B9%D9%87%D8%AF%D8%A7%D8%AA%20%D9%85%D8%AA%D8%AE%D8%B5%D8%B5%DB%8C%D9%86%20%D8%AF%D9%86%D8%AF%D8%A7%D9%86%D9%BE%D8%B2%D8%B4%DA%A9%DB%8C/%D8%B1%D8%A7%D9%87%D9%86%D9%85%D8%A7%DB%8C%20%D8%AA%D8%B9%D9%87%D8%AF%D8%A7%D8%AA%20%D9%85%D8%AA%D8%AE%D8%B5%D8%B5%DB%8C%D9%86%20%D8%AF%D9%86%D8%AF%D8%A7%D9%86%D9%BE%D8%B2%D8%B4%DA%A9%DB%8C/mosavab40.pdf' data-s='mosavab40.pdf تعهدات متخصصین دندانپزشکی'><span class='badge b-pdf'>pdf</span><span class='fname'>mosavab40.pdf</span><span class='fsize'>403 KB</span></a>
+<a class='file' href='%D8%AA%D8%B9%D9%87%D8%AF%D8%A7%D8%AA%20%D9%85%D8%AA%D8%AE%D8%B5%D8%B5%DB%8C%D9%86%20%D8%AF%D9%86%D8%AF%D8%A7%D9%86%D9%BE%D8%B2%D8%B4%DA%A9%DB%8C/%D8%A2%DB%8C%DB%8C%D9%86%20%D9%86%D8%A7%D9%85%D9%87%20%D8%AE%D8%AF%D9%85%D8%A7%D8%AA%20%D9%85%D8%AA%D8%B9%D9%87%D8%AF%DB%8C%D9%86%20%D8%AE%D8%AF%D9%85%D8%AA%20%D8%AF%D9%88%D8%B1%D9%87%20%D9%87%D8%A7%DB%8C%20%D8%AF%D9%86%D8%AF%D8%A7%D9%86%D9%BE%D8%B2%D8%B4%DA%A9%DB%8C.pdf' data-s='آیین نامه خدمات متعهدین خدمت دوره های دندانپزشکی.pdf تعهدات متخصصین دندانپزشکی'><span class='badge b-pdf'>pdf</span><span class='fname'>آیین نامه خدمات متعهدین خدمت دوره های دندانپزشکی.pdf</span><span class='fsize'>170 KB</span></a>
+<a class='file' href='%D8%AA%D8%B9%D9%87%D8%AF%D8%A7%D8%AA%20%D9%85%D8%AA%D8%AE%D8%B5%D8%B5%DB%8C%D9%86%20%D8%AF%D9%86%D8%AF%D8%A7%D9%86%D9%BE%D8%B2%D8%B4%DA%A9%DB%8C/%D8%B1%D8%A7%D9%87%D9%86%D9%85%D8%A7%DB%8C%20%D8%AA%D8%B9%D9%87%D8%AF%D8%A7%D8%AA%20%D9%85%D8%AA%D8%AE%D8%B5%D8%B5%DB%8C%D9%86%20%D8%AF%D9%86%D8%AF%D8%A7%D9%86%D9%BE%D8%B2%D8%B4%DA%A9%DB%8C/%D8%A8%D9%87%20%D9%86%D8%A7%D9%85%20%D8%A7%D9%88%20%DA%86%DA%A9%20-%D8%A7%D8%B1%D8%B3%D8%A7%D9%84%20%D8%A8%D9%87%20%D8%AF%D8%A7%D9%86%D8%B4%DA%AF%D8%A7%D9%87%D9%87%D8%A7%20-%20%DA%86%DA%A9%20%D9%84%DB%8C%D8%B3%D8%AA%20%D8%AA%D9%85%D8%AF%DB%8C%D8%AF.docx' data-s='به نام او چک -ارسال به دانشگاهها - چک لیست تمدید.docx تعهدات متخصصین دندانپزشکی'><span class='badge b-doc'>docx</span><span class='fname'>به نام او چک -ارسال به دانشگاهها - چک لیست تمدید.docx</span><span class='fsize'>16 KB</span></a>
+<a class='file' href='%D8%AA%D8%B9%D9%87%D8%AF%D8%A7%D8%AA%20%D9%85%D8%AA%D8%AE%D8%B5%D8%B5%DB%8C%D9%86%20%D8%AF%D9%86%D8%AF%D8%A7%D9%86%D9%BE%D8%B2%D8%B4%DA%A9%DB%8C/%D8%B1%D8%A7%D9%87%D9%86%D9%85%D8%A7%DB%8C%20%D8%AA%D8%B9%D9%87%D8%AF%D8%A7%D8%AA%20%D9%85%D8%AA%D8%AE%D8%B5%D8%B5%DB%8C%D9%86%20%D8%AF%D9%86%D8%AF%D8%A7%D9%86%D9%BE%D8%B2%D8%B4%DA%A9%DB%8C/%D8%A8%D9%87%20%D9%86%D8%A7%D9%85%20%D8%A7%D9%88%20%DA%86%DA%A9%20%D9%84%DB%8C%D8%B3%D8%AA%20%D8%B5%D8%AF%D9%88%D8%B1%20%DA%AF%D9%88%D8%A7%D9%87%DB%8C%20%D9%BE%D8%A7%DB%8C%D8%A7%D9%86%20%D8%AA%D8%B9%D9%87%D8%AF%D8%A7%D8%AA.docx' data-s='به نام او چک لیست صدور گواهی پایان تعهدات.docx تعهدات متخصصین دندانپزشکی'><span class='badge b-doc'>docx</span><span class='fname'>به نام او چک لیست صدور گواهی پایان تعهدات.docx</span><span class='fsize'>16 KB</span></a>
+<a class='file' href='%D8%AA%D8%B9%D9%87%D8%AF%D8%A7%D8%AA%20%D9%85%D8%AA%D8%AE%D8%B5%D8%B5%DB%8C%D9%86%20%D8%AF%D9%86%D8%AF%D8%A7%D9%86%D9%BE%D8%B2%D8%B4%DA%A9%DB%8C/%D8%B1%D8%A7%D9%87%D9%86%D9%85%D8%A7%DB%8C%20%D8%AA%D8%B9%D9%87%D8%AF%D8%A7%D8%AA%20%D9%85%D8%AA%D8%AE%D8%B5%D8%B5%DB%8C%D9%86%20%D8%AF%D9%86%D8%AF%D8%A7%D9%86%D9%BE%D8%B2%D8%B4%DA%A9%DB%8C/%D8%AA%D8%AE%D9%84%DB%8C%D8%B5%20%D9%85%D9%82%D8%B1%D8%B1%D8%A7%D8%AA.docx' data-s='تخلیص مقررات.docx تعهدات متخصصین دندانپزشکی'><span class='badge b-doc'>docx</span><span class='fname'>تخلیص مقررات.docx</span><span class='fsize'>28 KB</span></a>
+<a class='file' href='%D8%AA%D8%B9%D9%87%D8%AF%D8%A7%D8%AA%20%D9%85%D8%AA%D8%AE%D8%B5%D8%B5%DB%8C%D9%86%20%D8%AF%D9%86%D8%AF%D8%A7%D9%86%D9%BE%D8%B2%D8%B4%DA%A9%DB%8C/%D8%B1%D8%A7%D9%87%D9%86%D9%85%D8%A7%DB%8C%20%D8%AA%D8%B9%D9%87%D8%AF%D8%A7%D8%AA%20%D9%85%D8%AA%D8%AE%D8%B5%D8%B5%DB%8C%D9%86%20%D8%AF%D9%86%D8%AF%D8%A7%D9%86%D9%BE%D8%B2%D8%B4%DA%A9%DB%8C/%D8%B1%D8%A7%D9%87%D9%86%D9%85%D8%A7%DB%8C%20%D8%AA%D8%B9%D9%87%D8%AF%D8%A7%D8%AA%20%D8%AA%D8%AE%D8%B5%D8%B5%DB%8C%20%D8%AF%D9%86%D8%AF%D8%A7%D9%86%D9%BE%D8%B2%D8%B4%DA%A9%DB%8C%20-%D8%AA%D8%AE%D9%84%DB%8C%D8%B5%20%D9%85%D9%82%D8%B1%D8%B1%D8%A7%D8%AA.docx' data-s='راهنمای تعهدات تخصصی دندانپزشکی -تخلیص مقررات.docx تعهدات متخصصین دندانپزشکی'><span class='badge b-doc'>docx</span><span class='fname'>راهنمای تعهدات تخصصی دندانپزشکی -تخلیص مقررات.docx</span><span class='fsize'>27 KB</span></a>
+<a class='file' href='%D8%AA%D8%B9%D9%87%D8%AF%D8%A7%D8%AA%20%D9%85%D8%AA%D8%AE%D8%B5%D8%B5%DB%8C%D9%86%20%D8%AF%D9%86%D8%AF%D8%A7%D9%86%D9%BE%D8%B2%D8%B4%DA%A9%DB%8C/New%20folder/%D8%B5%D9%88%D8%B1%D8%AA%D8%AC%D9%84%D8%B3%D9%87%2020001.jpg' data-s='صورتجلسه 20001.jpg تعهدات متخصصین دندانپزشکی'><span class='badge b-img'>jpg</span><span class='fname'>صورتجلسه 20001.jpg</span><span class='fsize'>380 KB</span></a>
+<a class='file' href='%D8%AA%D8%B9%D9%87%D8%AF%D8%A7%D8%AA%20%D9%85%D8%AA%D8%AE%D8%B5%D8%B5%DB%8C%D9%86%20%D8%AF%D9%86%D8%AF%D8%A7%D9%86%D9%BE%D8%B2%D8%B4%DA%A9%DB%8C/New%20folder/%D8%B5%D9%88%D8%B1%D8%AA%D8%AC%D9%84%D8%B3%D9%870002.jpg' data-s='صورتجلسه0002.jpg تعهدات متخصصین دندانپزشکی'><span class='badge b-img'>jpg</span><span class='fname'>صورتجلسه0002.jpg</span><span class='fsize'>885 KB</span></a>
+<a class='file' href='%D8%AA%D8%B9%D9%87%D8%AF%D8%A7%D8%AA%20%D9%85%D8%AA%D8%AE%D8%B5%D8%B5%DB%8C%D9%86%20%D8%AF%D9%86%D8%AF%D8%A7%D9%86%D9%BE%D8%B2%D8%B4%DA%A9%DB%8C/%D9%86%D8%AD%D9%88%D9%87%20%D9%81%D8%B9%D8%A7%D9%84%DB%8C%D8%AA%20%D8%AF%D8%B3%D8%AA%DB%8C%D8%A7%D8%B1%D8%A7%D9%86%20%D9%88%20%D9%85%D8%AA%D8%AE%D8%B5%D8%B5%DB%8C%D9%86%20%D8%AF%D9%86%D8%AF%D8%A7%D9%86%E2%80%8C%D9%BE%D8%B2%D8%B4%DA%A9%DB%8C.pdf' data-s='نحوه فعالیت دستیاران و متخصصین دندان‌پزشکی.pdf تعهدات متخصصین دندانپزشکی'><span class='badge b-pdf'>pdf</span><span class='fname'>نحوه فعالیت دستیاران و متخصصین دندان‌پزشکی.pdf</span><span class='fsize'>124 KB</span></a>
+</div></details>
+<details class='cat' open><summary><span class='cat-title'>تعهدات نیرو های استخدامی</span><span class='cat-count'>1 فایل</span></summary><div class='files'>
+<a class='file' href='%D8%AA%D8%B9%D9%87%D8%AF%D8%A7%D8%AA%20%D9%86%DB%8C%D8%B1%D9%88%20%D9%87%D8%A7%DB%8C%20%D8%A7%D8%B3%D8%AA%D8%AE%D8%AF%D8%A7%D9%85%DB%8C/%D8%AA%D8%B9%D9%87%D8%AF%D8%A7%D8%AA%20%D8%A7%D8%B3%D8%AA%D8%AE%D8%AF%D8%A7%D9%85%DB%8C.jpg' data-s='تعهدات استخدامی.jpg تعهدات نیرو های استخدامی'><span class='badge b-img'>jpg</span><span class='fname'>تعهدات استخدامی.jpg</span><span class='fsize'>72 KB</span></a>
+</div></details>
+<details class='cat' open><summary><span class='cat-title'>تمام وقتی پزشکان</span><span class='cat-count'>2 فایل</span></summary><div class='files'>
+<a class='file' href='%D8%AA%D9%85%D8%A7%D9%85%20%D9%88%D9%82%D8%AA%DB%8C%20%D9%BE%D8%B2%D8%B4%DA%A9%D8%A7%D9%86/%D8%A2%D8%A6%DB%8C%D9%86%20%D9%86%D8%A7%D9%85%D9%87%20%D9%BE%D8%B1%D8%AF%D8%A7%D8%AE%D8%AA%202%D9%83%D8%A7-1393.pdf' data-s='آئین نامه پرداخت 2كا-1393.pdf تمام وقتی پزشکان'><span class='badge b-pdf'>pdf</span><span class='fname'>آئین نامه پرداخت 2كا-1393.pdf</span><span class='fsize'>761 KB</span></a>
+<a class='file' href='%D8%AA%D9%85%D8%A7%D9%85%20%D9%88%D9%82%D8%AA%DB%8C%20%D9%BE%D8%B2%D8%B4%DA%A9%D8%A7%D9%86/%D8%B4%D9%87%D8%B1%DB%8C%D9%88%D8%B1%201400_%D9%85%D8%B5%D9%88%D8%A8%D9%87%20%D9%87%DB%8C%D8%A7%D8%AA%20%D9%88%D8%B2%DB%8C%D8%B1%D8%A7%D9%86-%D8%AA%D9%85%D8%A7%D9%85%20%D9%88%D9%82%D8%AA%DB%8C.pdf' data-s='شهریور 1400_مصوبه هیات وزیران-تمام وقتی.pdf تمام وقتی پزشکان'><span class='badge b-pdf'>pdf</span><span class='fname'>شهریور 1400_مصوبه هیات وزیران-تمام وقتی.pdf</span><span class='fsize'>264 KB</span></a>
+</div></details>
+<details class='cat' open><summary><span class='cat-title'>دستورالعمل آنکالی</span><span class='cat-count'>2 فایل</span></summary><div class='files'>
+<a class='file' href='%D8%AF%D8%B3%D8%AA%D9%88%D8%B1%D8%A7%D9%84%D8%B9%D9%85%D9%84%20%D8%A2%D9%86%DA%A9%D8%A7%D9%84%DB%8C/%D8%A2%D8%A6%DB%8C%D9%86%20%D9%86%D8%A7%D9%85%D9%87%20%D8%A2%D9%86%D9%83%D8%A7%D9%84%D9%8A.pdf' data-s='آئین نامه آنكالي.pdf دستورالعمل آنکالی'><span class='badge b-pdf'>pdf</span><span class='fname'>آئین نامه آنكالي.pdf</span><span class='fsize'>53 KB</span></a>
+<a class='file' href='%D8%AF%D8%B3%D8%AA%D9%88%D8%B1%D8%A7%D9%84%D8%B9%D9%85%D9%84%20%D8%A2%D9%86%DA%A9%D8%A7%D9%84%DB%8C/%D9%86%D8%AD%D9%88%D9%87%20%D8%A2%D9%86%DA%A9%D8%A7%D9%84%DB%8C%20%D9%BE%D8%B2%D8%B4%DA%A9%20-%20%D8%B3%D8%A7%D9%84%201398.pdf' data-s='نحوه آنکالی پزشک - سال 1398.pdf دستورالعمل آنکالی'><span class='badge b-pdf'>pdf</span><span class='fname'>نحوه آنکالی پزشک - سال 1398.pdf</span><span class='fsize'>707 KB</span></a>
+</div></details>
+<details class='cat' open><summary><span class='cat-title'>دستورالعمل جایابی متخصص متعهد خدمت سهمیه مناطق محروم</span><span class='cat-count'>7 فایل</span></summary><div class='files'>
+<a class='file' href='%D8%AF%D8%B3%D8%AA%D9%88%D8%B1%D8%A7%D9%84%D8%B9%D9%85%D9%84%20%D8%AC%D8%A7%DB%8C%D8%A7%D8%A8%DB%8C%20%D9%85%D8%AA%D8%AE%D8%B5%D8%B5%20%D9%85%D8%AA%D8%B9%D9%87%D8%AF%20%D8%AE%D8%AF%D9%85%D8%AA%20%D8%B3%D9%87%D9%85%DB%8C%D9%87%20%D9%85%D9%86%D8%A7%D8%B7%D9%82%20%D9%85%D8%AD%D8%B1%D9%88%D9%85/1.jpg' data-s='1.jpg دستورالعمل جایابی متخصص متعهد خدمت سهمیه مناطق محروم'><span class='badge b-img'>jpg</span><span class='fname'>1.jpg</span><span class='fsize'>133 KB</span></a>
+<a class='file' href='%D8%AF%D8%B3%D8%AA%D9%88%D8%B1%D8%A7%D9%84%D8%B9%D9%85%D9%84%20%D8%AC%D8%A7%DB%8C%D8%A7%D8%A8%DB%8C%20%D9%85%D8%AA%D8%AE%D8%B5%D8%B5%20%D9%85%D8%AA%D8%B9%D9%87%D8%AF%20%D8%AE%D8%AF%D9%85%D8%AA%20%D8%B3%D9%87%D9%85%DB%8C%D9%87%20%D9%85%D9%86%D8%A7%D8%B7%D9%82%20%D9%85%D8%AD%D8%B1%D9%88%D9%85/2.jpg' data-s='2.jpg دستورالعمل جایابی متخصص متعهد خدمت سهمیه مناطق محروم'><span class='badge b-img'>jpg</span><span class='fname'>2.jpg</span><span class='fsize'>210 KB</span></a>
+<a class='file' href='%D8%AF%D8%B3%D8%AA%D9%88%D8%B1%D8%A7%D9%84%D8%B9%D9%85%D9%84%20%D8%AC%D8%A7%DB%8C%D8%A7%D8%A8%DB%8C%20%D9%85%D8%AA%D8%AE%D8%B5%D8%B5%20%D9%85%D8%AA%D8%B9%D9%87%D8%AF%20%D8%AE%D8%AF%D9%85%D8%AA%20%D8%B3%D9%87%D9%85%DB%8C%D9%87%20%D9%85%D9%86%D8%A7%D8%B7%D9%82%20%D9%85%D8%AD%D8%B1%D9%88%D9%85/3.jpg' data-s='3.jpg دستورالعمل جایابی متخصص متعهد خدمت سهمیه مناطق محروم'><span class='badge b-img'>jpg</span><span class='fname'>3.jpg</span><span class='fsize'>119 KB</span></a>
+<a class='file' href='%D8%AF%D8%B3%D8%AA%D9%88%D8%B1%D8%A7%D9%84%D8%B9%D9%85%D9%84%20%D8%AC%D8%A7%DB%8C%D8%A7%D8%A8%DB%8C%20%D9%85%D8%AA%D8%AE%D8%B5%D8%B5%20%D9%85%D8%AA%D8%B9%D9%87%D8%AF%20%D8%AE%D8%AF%D9%85%D8%AA%20%D8%B3%D9%87%D9%85%DB%8C%D9%87%20%D9%85%D9%86%D8%A7%D8%B7%D9%82%20%D9%85%D8%AD%D8%B1%D9%88%D9%85/4.jpg' data-s='4.jpg دستورالعمل جایابی متخصص متعهد خدمت سهمیه مناطق محروم'><span class='badge b-img'>jpg</span><span class='fname'>4.jpg</span><span class='fsize'>432 KB</span></a>
+<a class='file' href='%D8%AF%D8%B3%D8%AA%D9%88%D8%B1%D8%A7%D9%84%D8%B9%D9%85%D9%84%20%D8%AC%D8%A7%DB%8C%D8%A7%D8%A8%DB%8C%20%D9%85%D8%AA%D8%AE%D8%B5%D8%B5%20%D9%85%D8%AA%D8%B9%D9%87%D8%AF%20%D8%AE%D8%AF%D9%85%D8%AA%20%D8%B3%D9%87%D9%85%DB%8C%D9%87%20%D9%85%D9%86%D8%A7%D8%B7%D9%82%20%D9%85%D8%AD%D8%B1%D9%88%D9%85/%D8%A7%D8%A8%D9%84%D8%A7%D8%BA%20%D8%AF%D8%B3%D8%AA%D9%88%D8%B1%D8%A7%D9%84%D8%B9%D9%85%D9%84%2022%D9%81%D8%B1%D9%88%D8%B1%D8%AF%DB%8C%D9%86%201400.pdf' data-s='ابلاغ دستورالعمل 22فروردین 1400.pdf دستورالعمل جایابی متخصص متعهد خدمت سهمیه مناطق محروم'><span class='badge b-pdf'>pdf</span><span class='fname'>ابلاغ دستورالعمل 22فروردین 1400.pdf</span><span class='fsize'>65 KB</span></a>
+<a class='file' href='%D8%AF%D8%B3%D8%AA%D9%88%D8%B1%D8%A7%D9%84%D8%B9%D9%85%D9%84%20%D8%AC%D8%A7%DB%8C%D8%A7%D8%A8%DB%8C%20%D9%85%D8%AA%D8%AE%D8%B5%D8%B5%20%D9%85%D8%AA%D8%B9%D9%87%D8%AF%20%D8%AE%D8%AF%D9%85%D8%AA%20%D8%B3%D9%87%D9%85%DB%8C%D9%87%20%D9%85%D9%86%D8%A7%D8%B7%D9%82%20%D9%85%D8%AD%D8%B1%D9%88%D9%85/%D8%AF%D8%B3%D8%AA%D9%88%D8%B1%D8%A7%D9%84%D8%B9%D9%85%D9%84%20%D8%AC%D8%A7%DB%8C%D8%A7%D8%A8%DB%8C%20-1400.pdf' data-s='دستورالعمل جایابی -1400.pdf دستورالعمل جایابی متخصص متعهد خدمت سهمیه مناطق محروم'><span class='badge b-pdf'>pdf</span><span class='fname'>دستورالعمل جایابی -1400.pdf</span><span class='fsize'>1.0 MB</span></a>
+<a class='file' href='%D8%AF%D8%B3%D8%AA%D9%88%D8%B1%D8%A7%D9%84%D8%B9%D9%85%D9%84%20%D8%AC%D8%A7%DB%8C%D8%A7%D8%A8%DB%8C%20%D9%85%D8%AA%D8%AE%D8%B5%D8%B5%20%D9%85%D8%AA%D8%B9%D9%87%D8%AF%20%D8%AE%D8%AF%D9%85%D8%AA%20%D8%B3%D9%87%D9%85%DB%8C%D9%87%20%D9%85%D9%86%D8%A7%D8%B7%D9%82%20%D9%85%D8%AD%D8%B1%D9%88%D9%85/%D9%86%D8%A7%D9%85%D9%87%20%D9%BE%DB%8C%D8%B1%D9%88%20%D8%A7%D8%A8%D9%84%D8%A7%D8%BA%20%D8%AF%D8%B3%D8%AA%D9%88%D8%B1%D8%A7%D9%84%D8%B9%D9%85%D9%84%2015%20%D8%A7%D8%B1%D8%AF%DB%8C%D8%A8%D9%87%D8%B4%D8%AA%201400.pdf' data-s='نامه پیرو ابلاغ دستورالعمل 15 اردیبهشت 1400.pdf دستورالعمل جایابی متخصص متعهد خدمت سهمیه مناطق محروم'><span class='badge b-pdf'>pdf</span><span class='fname'>نامه پیرو ابلاغ دستورالعمل 15 اردیبهشت 1400.pdf</span><span class='fsize'>62 KB</span></a>
+</div></details>
+<details class='cat' open><summary><span class='cat-title'>دستورالعمل مقمیی</span><span class='cat-count'>2 فایل</span></summary><div class='files'>
+<a class='file' href='%D8%AF%D8%B3%D8%AA%D9%88%D8%B1%D8%A7%D9%84%D8%B9%D9%85%D9%84%20%D9%85%D9%82%D9%85%DB%8C%DB%8C/%D8%AD%D9%82%20%D8%A7%D9%84%D8%B2%D8%AD%D9%85%D9%87%20%D9%85%D9%82%DB%8C%D9%85%DB%8C.JPG' data-s='حق الزحمه مقیمی.JPG دستورالعمل مقمیی'><span class='badge b-img'>jpg</span><span class='fname'>حق الزحمه مقیمی.JPG</span><span class='fsize'>38 KB</span></a>
+<a class='file' href='%D8%AF%D8%B3%D8%AA%D9%88%D8%B1%D8%A7%D9%84%D8%B9%D9%85%D9%84%20%D9%85%D9%82%D9%85%DB%8C%DB%8C/%D8%AF%D8%B3%D8%AA%D9%88%D8%B1%D8%A7%D9%84%D8%B9%D9%85%D9%84%20%D9%85%D9%82%DB%8C%D9%85%DB%8C%20-%20%D9%88%DB%8C%D8%B1%D8%A7%DB%8C%D8%B4%20%D8%B3%D9%88%D9%85.pdf' data-s='دستورالعمل مقیمی - ویرایش سوم.pdf دستورالعمل مقمیی'><span class='badge b-pdf'>pdf</span><span class='fname'>دستورالعمل مقیمی - ویرایش سوم.pdf</span><span class='fsize'>8.3 MB</span></a>
+</div></details>
+<details class='cat' open><summary><span class='cat-title'>دستیاران تخصصی</span><span class='cat-count'>5 فایل</span></summary><div class='files'>
+<a class='file' href='%D8%AF%D8%B3%D8%AA%DB%8C%D8%A7%D8%B1%D8%A7%D9%86%20%D8%AA%D8%AE%D8%B5%D8%B5%DB%8C/%D8%A8%D8%AE%D8%B4%D9%86%D8%A7%D9%85%D9%87%20%D8%A8%DB%8C%D9%85%D9%87%20%D8%AF%D8%B1%D9%85%D8%A7%D9%86%20%D9%88%20%D8%A8%D8%A7%D8%B2%D9%86%D8%B4%D8%B3%D8%AA%DA%AF%DB%8C%20%D8%AF%D8%B3%D8%AA%DB%8C%D8%A7%D8%B1%D8%A7%D9%86%20%D8%B9%D9%84%D9%88%D9%85%20%D9%BE%D8%B2%D8%B4%DA%A9%DB%8C%20%D8%AF%D8%B1%20%D8%AF%D9%88%D8%B1%D8%A7%D9%86%20%D8%AA%D8%AD%D8%B5%DB%8C%D9%84/60c6edc3-8b4a-4e11-8686-ffc5ce6b5ffe.pdf' data-s='60c6edc3-8b4a-4e11-8686-ffc5ce6b5ffe.pdf دستیاران تخصصی'><span class='badge b-pdf'>pdf</span><span class='fname'>60c6edc3-8b4a-4e11-8686-ffc5ce6b5ffe.pdf</span><span class='fsize'>213 KB</span></a>
+<a class='file' href='%D8%AF%D8%B3%D8%AA%DB%8C%D8%A7%D8%B1%D8%A7%D9%86%20%D8%AA%D8%AE%D8%B5%D8%B5%DB%8C/%D8%A8%D8%AE%D8%B4%D9%86%D8%A7%D9%85%D9%87%20%D8%A8%DB%8C%D9%85%D9%87%20%D8%AF%D8%B1%D9%85%D8%A7%D9%86%20%D9%88%20%D8%A8%D8%A7%D8%B2%D9%86%D8%B4%D8%B3%D8%AA%DA%AF%DB%8C%20%D8%AF%D8%B3%D8%AA%DB%8C%D8%A7%D8%B1%D8%A7%D9%86%20%D8%B9%D9%84%D9%88%D9%85%20%D9%BE%D8%B2%D8%B4%DA%A9%DB%8C%20%D8%AF%D8%B1%20%D8%AF%D9%88%D8%B1%D8%A7%D9%86%20%D8%AA%D8%AD%D8%B5%DB%8C%D9%84/a06c24c9-ab45-4717-a7e3-4a72f59049c5.pdf' data-s='a06c24c9-ab45-4717-a7e3-4a72f59049c5.pdf دستیاران تخصصی'><span class='badge b-pdf'>pdf</span><span class='fname'>a06c24c9-ab45-4717-a7e3-4a72f59049c5.pdf</span><span class='fsize'>134 KB</span></a>
+<a class='file' href='%D8%AF%D8%B3%D8%AA%DB%8C%D8%A7%D8%B1%D8%A7%D9%86%20%D8%AA%D8%AE%D8%B5%D8%B5%DB%8C/%D8%AF%D8%B3%D8%AA%D9%88%D8%B1%20%D8%A7%D9%84%D8%B9%D9%85%D9%84%20%D9%86%D8%AD%D9%88%D9%87%20%D8%A7%D8%B3%D8%AA%D9%81%D8%A7%D8%AF%D9%87%20%D8%A7%D8%B2%20%D9%85%D8%B1%D8%AE%D8%B5%DB%8C%20%D9%88%DA%A9%D8%B4%DB%8C%DA%A9%20%D8%AF%D8%B3%D8%AA%DB%8C%D8%A7%D8%B1%D8%A7%D9%86%20%D8%AF%D8%A7%D8%B1%D8%A7%DB%8C%20%D9%81%D8%B1%D8%B2%D9%86%D8%AF%20%D8%B2%DB%8C%D8%B1%20%D8%AF%D9%88%20%D8%B3%D8%A7%D9%84%20%D8%AF%D8%B1%20%D8%B1%D8%A7%D8%B3%D8%AA%D8%A7%DB%8C%20%D8%AD%D9%85%D8%A7%DB%8C%D8%AA%20%D8%A7%D8%B2%20%D8%AE%D8%A7%D9%86%D9%88%D8%A7%D8%AF%D9%87%20%D9%88%D8%AC%D9%88%D8%A7%D9%86%DB%8C%20%D8%AC%D9%85%D8%B9%DB%8C%D8%AA/%D8%A2%D8%A6%DB%8C%D9%86%20%D9%86%D8%A7%D9%85%D9%87%202%D8%AF%D8%B3%D8%AA%DB%8C%D8%A7%D8%B1%DB%8C%20%D9%88%20%D8%A8%D8%B1%D9%86%D8%A7%D9%85%D9%87%20%D8%AC.pdf' data-s='آئین نامه 2دستیاری و برنامه ج.pdf دستیاران تخصصی'><span class='badge b-pdf'>pdf</span><span class='fname'>آئین نامه 2دستیاری و برنامه ج.pdf</span><span class='fsize'>119 KB</span></a>
+<a class='file' href='%D8%AF%D8%B3%D8%AA%DB%8C%D8%A7%D8%B1%D8%A7%D9%86%20%D8%AA%D8%AE%D8%B5%D8%B5%DB%8C/%D9%82%D9%88%D8%A7%D9%86%DB%8C%D9%86%20%D8%AF%D9%88%D8%B1%D9%87%20%D8%AF%D8%B3%D8%AA%DB%8C%D8%A7%D8%B1%DB%8C.pdf' data-s='قوانین دوره دستیاری.pdf دستیاران تخصصی'><span class='badge b-pdf'>pdf</span><span class='fname'>قوانین دوره دستیاری.pdf</span><span class='fsize'>732 KB</span></a>
+<a class='file' href='%D8%AF%D8%B3%D8%AA%DB%8C%D8%A7%D8%B1%D8%A7%D9%86%20%D8%AA%D8%AE%D8%B5%D8%B5%DB%8C/%D8%AF%D8%B3%D8%AA%D9%88%D8%B1%20%D8%A7%D9%84%D8%B9%D9%85%D9%84%20%D9%86%D8%AD%D9%88%D9%87%20%D8%A7%D8%B3%D8%AA%D9%81%D8%A7%D8%AF%D9%87%20%D8%A7%D8%B2%20%D9%85%D8%B1%D8%AE%D8%B5%DB%8C%20%D9%88%DA%A9%D8%B4%DB%8C%DA%A9%20%D8%AF%D8%B3%D8%AA%DB%8C%D8%A7%D8%B1%D8%A7%D9%86%20%D8%AF%D8%A7%D8%B1%D8%A7%DB%8C%20%D9%81%D8%B1%D8%B2%D9%86%D8%AF%20%D8%B2%DB%8C%D8%B1%20%D8%AF%D9%88%20%D8%B3%D8%A7%D9%84%20%D8%AF%D8%B1%20%D8%B1%D8%A7%D8%B3%D8%AA%D8%A7%DB%8C%20%D8%AD%D9%85%D8%A7%DB%8C%D8%AA%20%D8%A7%D8%B2%20%D8%AE%D8%A7%D9%86%D9%88%D8%A7%D8%AF%D9%87%20%D9%88%D8%AC%D9%88%D8%A7%D9%86%DB%8C%20%D8%AC%D9%85%D8%B9%DB%8C%D8%AA/%D9%85%D8%B5%D9%88%D8%A8%D8%A7%D8%AA%20%D9%86%D8%B4%D8%B3%D8%AA%2099.pdf' data-s='مصوبات نشست 99.pdf دستیاران تخصصی'><span class='badge b-pdf'>pdf</span><span class='fname'>مصوبات نشست 99.pdf</span><span class='fsize'>1.9 MB</span></a>
+</div></details>
+<details class='cat' open><summary><span class='cat-title'>سهمیه خانم ها</span><span class='cat-count'>2 فایل</span></summary><div class='files'>
+<a class='file' href='%D8%B3%D9%87%D9%85%DB%8C%D9%87%20%D8%AE%D8%A7%D9%86%D9%85%20%D9%87%D8%A7/%D8%B3%D9%87%D9%85%DB%8C%D9%87%20%D8%B2%D9%86%D8%A7%D9%86.doc' data-s='سهمیه زنان.doc سهمیه خانم ها'><span class='badge b-doc'>doc</span><span class='fname'>سهمیه زنان.doc</span><span class='fsize'>70 KB</span></a>
+<a class='file' href='%D8%B3%D9%87%D9%85%DB%8C%D9%87%20%D8%AE%D8%A7%D9%86%D9%85%20%D9%87%D8%A7/%D9%85%D8%AF%D8%AA%20%D9%85%D8%AA%D8%B9%D9%87%D8%AF%DB%8C%D9%86%20%D8%B3%D9%87%D9%85%DB%8C%D9%87%20%D8%AE%D8%A7%D9%86%D9%85%20%D9%87%D8%A7.pdf' data-s='مدت متعهدین سهمیه خانم ها.pdf سهمیه خانم ها'><span class='badge b-pdf'>pdf</span><span class='fname'>مدت متعهدین سهمیه خانم ها.pdf</span><span class='fsize'>102 KB</span></a>
+</div></details>
+<details class='cat' open><summary><span class='cat-title'>سهمیه مازاد مناطق محروم</span><span class='cat-count'>16 فایل</span></summary><div class='files'>
+<a class='file' href='%D8%B3%D9%87%D9%85%DB%8C%D9%87%20%D9%85%D8%A7%D8%B2%D8%A7%D8%AF%20%D9%85%D9%86%D8%A7%D8%B7%D9%82%20%D9%85%D8%AD%D8%B1%D9%88%D9%85/%D8%AF%D8%B3%D8%AA%D9%88%D8%B1%D8%A7%D9%84%D8%B9%D9%85%D9%84%20%D8%AC%D8%AF%DB%8C%D8%AF%20%D8%AC%D8%A7%DB%8C%D8%A7%D8%A8%DB%8C%20%D9%86%DB%8C%D8%B1%D9%88%DB%8C%20%D9%87%D8%A7%DB%8C%20%D9%85%D8%AA%D8%B9%D9%87%D8%AF%20%D8%A8%D9%87%20%D8%AE%D8%AF%D9%85%D8%AA%20-%20%D8%A7%D8%B1%D8%AF%DB%8C%D8%A8%D9%87%D8%B4%D8%AA%201400%20%2B%20%D9%BE%DB%8C%D8%B1%D9%88/1.jpg' data-s='1.jpg سهمیه مازاد مناطق محروم'><span class='badge b-img'>jpg</span><span class='fname'>1.jpg</span><span class='fsize'>432 KB</span></a>
+<a class='file' href='%D8%B3%D9%87%D9%85%DB%8C%D9%87%20%D9%85%D8%A7%D8%B2%D8%A7%D8%AF%20%D9%85%D9%86%D8%A7%D8%B7%D9%82%20%D9%85%D8%AD%D8%B1%D9%88%D9%85/%D8%AF%D8%B3%D8%AA%D9%88%D8%B1%D8%A7%D9%84%D8%B9%D9%85%D9%84%20%D8%AC%D8%AF%DB%8C%D8%AF%20%D8%AC%D8%A7%DB%8C%D8%A7%D8%A8%DB%8C%20%D9%86%DB%8C%D8%B1%D9%88%DB%8C%20%D9%87%D8%A7%DB%8C%20%D9%85%D8%AA%D8%B9%D9%87%D8%AF%20%D8%A8%D9%87%20%D8%AE%D8%AF%D9%85%D8%AA%20-%20%D8%A7%D8%B1%D8%AF%DB%8C%D8%A8%D9%87%D8%B4%D8%AA%201400%20%2B%20%D9%BE%DB%8C%D8%B1%D9%88/2.jpg' data-s='2.jpg سهمیه مازاد مناطق محروم'><span class='badge b-img'>jpg</span><span class='fname'>2.jpg</span><span class='fsize'>133 KB</span></a>
+<a class='file' href='%D8%B3%D9%87%D9%85%DB%8C%D9%87%20%D9%85%D8%A7%D8%B2%D8%A7%D8%AF%20%D9%85%D9%86%D8%A7%D8%B7%D9%82%20%D9%85%D8%AD%D8%B1%D9%88%D9%85/%D8%AF%D8%B3%D8%AA%D9%88%D8%B1%D8%A7%D9%84%D8%B9%D9%85%D9%84%20%D8%AC%D8%AF%DB%8C%D8%AF%20%D8%AC%D8%A7%DB%8C%D8%A7%D8%A8%DB%8C%20%D9%86%DB%8C%D8%B1%D9%88%DB%8C%20%D9%87%D8%A7%DB%8C%20%D9%85%D8%AA%D8%B9%D9%87%D8%AF%20%D8%A8%D9%87%20%D8%AE%D8%AF%D9%85%D8%AA%20-%20%D8%A7%D8%B1%D8%AF%DB%8C%D8%A8%D9%87%D8%B4%D8%AA%201400%20%2B%20%D9%BE%DB%8C%D8%B1%D9%88/3.jpg' data-s='3.jpg سهمیه مازاد مناطق محروم'><span class='badge b-img'>jpg</span><span class='fname'>3.jpg</span><span class='fsize'>210 KB</span></a>
+<a class='file' href='%D8%B3%D9%87%D9%85%DB%8C%D9%87%20%D9%85%D8%A7%D8%B2%D8%A7%D8%AF%20%D9%85%D9%86%D8%A7%D8%B7%D9%82%20%D9%85%D8%AD%D8%B1%D9%88%D9%85/%D8%AF%D8%B3%D8%AA%D9%88%D8%B1%D8%A7%D9%84%D8%B9%D9%85%D9%84%20%D8%AC%D8%AF%DB%8C%D8%AF%20%D8%AC%D8%A7%DB%8C%D8%A7%D8%A8%DB%8C%20%D9%86%DB%8C%D8%B1%D9%88%DB%8C%20%D9%87%D8%A7%DB%8C%20%D9%85%D8%AA%D8%B9%D9%87%D8%AF%20%D8%A8%D9%87%20%D8%AE%D8%AF%D9%85%D8%AA%20-%20%D8%A7%D8%B1%D8%AF%DB%8C%D8%A8%D9%87%D8%B4%D8%AA%201400%20%2B%20%D9%BE%DB%8C%D8%B1%D9%88/4.jpg' data-s='4.jpg سهمیه مازاد مناطق محروم'><span class='badge b-img'>jpg</span><span class='fname'>4.jpg</span><span class='fsize'>119 KB</span></a>
+<a class='file' href='%D8%B3%D9%87%D9%85%DB%8C%D9%87%20%D9%85%D8%A7%D8%B2%D8%A7%D8%AF%20%D9%85%D9%86%D8%A7%D8%B7%D9%82%20%D9%85%D8%AD%D8%B1%D9%88%D9%85/%D9%82%D8%A7%D9%86%D9%88%D9%86%20%D8%A7%D8%B5%D9%84%D8%A7%D8%AD%20%D9%82%D8%A7%D9%86%D9%88%D9%86%20%D8%B9%D8%AF%D8%A7%D9%84%D8%AA%20%D8%A2%D9%85%D9%88%D8%B2%D8%B4%DB%8C%20-%201401/782025ff-0d9f-4866-93a8-06b3ba381219.pdf' data-s='782025ff-0d9f-4866-93a8-06b3ba381219.pdf سهمیه مازاد مناطق محروم'><span class='badge b-pdf'>pdf</span><span class='fname'>782025ff-0d9f-4866-93a8-06b3ba381219.pdf</span><span class='fsize'>100 KB</span></a>
+<a class='file' href='%D8%B3%D9%87%D9%85%DB%8C%D9%87%20%D9%85%D8%A7%D8%B2%D8%A7%D8%AF%20%D9%85%D9%86%D8%A7%D8%B7%D9%82%20%D9%85%D8%AD%D8%B1%D9%88%D9%85/%D8%AF%D8%B3%D8%AA%D9%88%D8%B1%D8%A7%D9%84%D8%B9%D9%85%D9%84%20%D8%AC%D8%AF%DB%8C%D8%AF%20%D8%AC%D8%A7%DB%8C%D8%A7%D8%A8%DB%8C%20%D9%86%DB%8C%D8%B1%D9%88%DB%8C%20%D9%87%D8%A7%DB%8C%20%D9%85%D8%AA%D8%B9%D9%87%D8%AF%20%D8%A8%D9%87%20%D8%AE%D8%AF%D9%85%D8%AA%20-%20%D8%A7%D8%B1%D8%AF%DB%8C%D8%A8%D9%87%D8%B4%D8%AA%201400%20%2B%20%D9%BE%DB%8C%D8%B1%D9%88/%D8%A7%D8%A8%D9%84%D8%A7%D8%BA%20%D8%AF%D8%B3%D8%AA%D9%88%D8%B1%D8%A7%D9%84%D8%B9%D9%85%D9%84%2022%D9%81%D8%B1%D9%88%D8%B1%D8%AF%DB%8C%D9%86%201400.pdf' data-s='ابلاغ دستورالعمل 22فروردین 1400.pdf سهمیه مازاد مناطق محروم'><span class='badge b-pdf'>pdf</span><span class='fname'>ابلاغ دستورالعمل 22فروردین 1400.pdf</span><span class='fsize'>65 KB</span></a>
+<a class='file' href='%D8%B3%D9%87%D9%85%DB%8C%D9%87%20%D9%85%D8%A7%D8%B2%D8%A7%D8%AF%20%D9%85%D9%86%D8%A7%D8%B7%D9%82%20%D9%85%D8%AD%D8%B1%D9%88%D9%85/%D8%A7%D8%AF%D8%A7%D9%85%D9%87%20%D8%AA%D8%AD%D8%B5%DB%8C%D9%84%20-%D8%A7%D8%A8%D9%84%D8%A7%D8%BA%DB%8C%20%D8%A7%D8%B1%D8%AF%DB%8C%D8%A8%D9%87%D8%B4%D8%AA%201405.pdf' data-s='ادامه تحصیل -ابلاغی اردیبهشت 1405.pdf سهمیه مازاد مناطق محروم'><span class='badge b-pdf'>pdf</span><span class='fname'>ادامه تحصیل -ابلاغی اردیبهشت 1405.pdf</span><span class='fsize'>151 KB</span></a>
+<a class='file' href='%D8%B3%D9%87%D9%85%DB%8C%D9%87%20%D9%85%D8%A7%D8%B2%D8%A7%D8%AF%20%D9%85%D9%86%D8%A7%D8%B7%D9%82%20%D9%85%D8%AD%D8%B1%D9%88%D9%85/%D8%A8%D8%AE%D8%B4%D9%86%D8%A7%D9%85%D9%87%20%D8%A2%D8%B0%D8%B1%201402.pdf' data-s='بخشنامه آذر 1402.pdf سهمیه مازاد مناطق محروم'><span class='badge b-pdf'>pdf</span><span class='fname'>بخشنامه آذر 1402.pdf</span><span class='fsize'>115 KB</span></a>
+<a class='file' href='%D8%B3%D9%87%D9%85%DB%8C%D9%87%20%D9%85%D8%A7%D8%B2%D8%A7%D8%AF%20%D9%85%D9%86%D8%A7%D8%B7%D9%82%20%D9%85%D8%AD%D8%B1%D9%88%D9%85/%D8%AF%D8%B3%D8%AA%D9%88%D8%B1%D8%A7%D9%84%D8%B9%D9%85%D9%84%20%D8%AC%D8%AF%DB%8C%D8%AF%20%D8%AC%D8%A7%DB%8C%D8%A7%D8%A8%DB%8C%20%D9%86%DB%8C%D8%B1%D9%88%DB%8C%20%D9%87%D8%A7%DB%8C%20%D9%85%D8%AA%D8%B9%D9%87%D8%AF%20%D8%A8%D9%87%20%D8%AE%D8%AF%D9%85%D8%AA%20-%20%D8%A7%D8%B1%D8%AF%DB%8C%D8%A8%D9%87%D8%B4%D8%AA%201400%20%2B%20%D9%BE%DB%8C%D8%B1%D9%88/%D8%AF%D8%B3%D8%AA%D9%88%D8%B1%D8%A7%D9%84%D8%B9%D9%85%D9%84%20%D8%AC%D8%A7%DB%8C%D8%A7%D8%A8%DB%8C%20-1400.pdf' data-s='دستورالعمل جایابی -1400.pdf سهمیه مازاد مناطق محروم'><span class='badge b-pdf'>pdf</span><span class='fname'>دستورالعمل جایابی -1400.pdf</span><span class='fsize'>1.0 MB</span></a>
+<a class='file' href='%D8%B3%D9%87%D9%85%DB%8C%D9%87%20%D9%85%D8%A7%D8%B2%D8%A7%D8%AF%20%D9%85%D9%86%D8%A7%D8%B7%D9%82%20%D9%85%D8%AD%D8%B1%D9%88%D9%85/%D9%82%D8%A7%D9%86%D9%88%D9%86%20%D8%A7%D8%B5%D9%84%D8%A7%D8%AD%20%D9%82%D8%A7%D9%86%D9%88%D9%86%20%D8%B9%D8%AF%D8%A7%D9%84%D8%AA%20%D8%A2%D9%85%D9%88%D8%B2%D8%B4%DB%8C%20-%201401/%D8%AF%D8%B3%D8%AA%D9%88%D8%B1%D8%A7%D9%84%D8%B9%D9%85%D9%84%20%D9%82%D8%A7%D9%86%D9%88%D9%86%20%D8%A7%D8%B5%D9%84%D8%A7%D8%AD%20%D8%B9%D8%AF%D8%A7%D9%84%D8%AA%20%D8%A2%D9%85%D9%88%D8%B2%D8%B4%DB%8C.pdf' data-s='دستورالعمل قانون اصلاح عدالت آموزشی.pdf سهمیه مازاد مناطق محروم'><span class='badge b-pdf'>pdf</span><span class='fname'>دستورالعمل قانون اصلاح عدالت آموزشی.pdf</span><span class='fsize'>6.6 MB</span></a>
+<a class='file' href='%D8%B3%D9%87%D9%85%DB%8C%D9%87%20%D9%85%D8%A7%D8%B2%D8%A7%D8%AF%20%D9%85%D9%86%D8%A7%D8%B7%D9%82%20%D9%85%D8%AD%D8%B1%D9%88%D9%85/%D8%B4%DB%8C%D9%88%D9%86%D8%A7%D9%85%D9%87%20%D9%BE%D8%B0%DB%8C%D8%B1%D8%B4%20%D8%AF%D8%A7%D9%86%D8%B4%D8%AC%D9%88%DB%8C%20%D8%A8%D9%88%D9%85%DB%8C%20-1394.pdf' data-s='شیونامه پذیرش دانشجوی بومی -1394.pdf سهمیه مازاد مناطق محروم'><span class='badge b-pdf'>pdf</span><span class='fname'>شیونامه پذیرش دانشجوی بومی -1394.pdf</span><span class='fsize'>228 KB</span></a>
+<a class='file' href='%D8%B3%D9%87%D9%85%DB%8C%D9%87%20%D9%85%D8%A7%D8%B2%D8%A7%D8%AF%20%D9%85%D9%86%D8%A7%D8%B7%D9%82%20%D9%85%D8%AD%D8%B1%D9%88%D9%85/%D8%AF%D8%B3%D8%AA%D9%88%D8%B1%D8%A7%D9%84%D8%B9%D9%85%D9%84%20%D8%A7%D8%AC%D8%B1%D8%A7%DB%8C%DB%8C%20%D8%AA%D8%B9%D9%87%D8%AF%20%D9%81%D8%A7%D8%B1%D8%BA%20%D8%A7%D9%84%D8%AA%D8%AD%D8%B5%DB%8C%D9%84%D8%A7%D9%86%20%D8%B1%D8%B4%D8%AA%D9%87%20%D9%87%D8%A7%DB%8C%20%D8%AA%D8%AE%D8%B5%D8%B5%DB%8C%20%D8%A8%D8%A7%D9%84%DB%8C%D9%86%DB%8C%20%D9%88%DB%8C%D8%B1%D8%A7%DB%8C%D8%B4%20%D8%B3%D8%A7%D9%84%201401/%D9%81%D8%A7%D9%82%D8%AF_%D8%B9%D9%86%D9%88%D8%A7%D9%86%20%281%29.pdf' data-s='فاقد_عنوان (1).pdf سهمیه مازاد مناطق محروم'><span class='badge b-pdf'>pdf</span><span class='fname'>فاقد_عنوان (1).pdf</span><span class='fsize'>8.8 MB</span></a>
+<a class='file' href='%D8%B3%D9%87%D9%85%DB%8C%D9%87%20%D9%85%D8%A7%D8%B2%D8%A7%D8%AF%20%D9%85%D9%86%D8%A7%D8%B7%D9%82%20%D9%85%D8%AD%D8%B1%D9%88%D9%85/%D8%AF%D8%B3%D8%AA%D9%88%D8%B1%D8%A7%D9%84%D8%B9%D9%85%D9%84%20%D8%A7%D8%AC%D8%B1%D8%A7%DB%8C%DB%8C%20%D8%AA%D8%B9%D9%87%D8%AF%20%D9%81%D8%A7%D8%B1%D8%BA%20%D8%A7%D9%84%D8%AA%D8%AD%D8%B5%DB%8C%D9%84%D8%A7%D9%86%20%D8%B1%D8%B4%D8%AA%D9%87%20%D9%87%D8%A7%DB%8C%20%D8%AA%D8%AE%D8%B5%D8%B5%DB%8C%20%D8%A8%D8%A7%D9%84%DB%8C%D9%86%DB%8C%20%D9%88%DB%8C%D8%B1%D8%A7%DB%8C%D8%B4%20%D8%B3%D8%A7%D9%84%201401/%D9%81%D8%A7%D9%82%D8%AF_%D8%B9%D9%86%D9%88%D8%A7%D9%86%20%282%29.pdf' data-s='فاقد_عنوان (2).pdf سهمیه مازاد مناطق محروم'><span class='badge b-pdf'>pdf</span><span class='fname'>فاقد_عنوان (2).pdf</span><span class='fsize'>2.4 MB</span></a>
+<a class='file' href='%D8%B3%D9%87%D9%85%DB%8C%D9%87%20%D9%85%D8%A7%D8%B2%D8%A7%D8%AF%20%D9%85%D9%86%D8%A7%D8%B7%D9%82%20%D9%85%D8%AD%D8%B1%D9%88%D9%85/%D8%AF%D8%B3%D8%AA%D9%88%D8%B1%D8%A7%D9%84%D8%B9%D9%85%D9%84%20%D8%A7%D8%AC%D8%B1%D8%A7%DB%8C%DB%8C%20%D8%AA%D8%B9%D9%87%D8%AF%20%D9%81%D8%A7%D8%B1%D8%BA%20%D8%A7%D9%84%D8%AA%D8%AD%D8%B5%DB%8C%D9%84%D8%A7%D9%86%20%D8%B1%D8%B4%D8%AA%D9%87%20%D9%87%D8%A7%DB%8C%20%D8%AA%D8%AE%D8%B5%D8%B5%DB%8C%20%D8%A8%D8%A7%D9%84%DB%8C%D9%86%DB%8C%20%D9%88%DB%8C%D8%B1%D8%A7%DB%8C%D8%B4%20%D8%B3%D8%A7%D9%84%201401/%D9%81%D8%A7%D9%82%D8%AF_%D8%B9%D9%86%D9%88%D8%A7%D9%86.pdf' data-s='فاقد_عنوان.pdf سهمیه مازاد مناطق محروم'><span class='badge b-pdf'>pdf</span><span class='fname'>فاقد_عنوان.pdf</span><span class='fsize'>109 KB</span></a>
+<a class='file' href='%D8%B3%D9%87%D9%85%DB%8C%D9%87%20%D9%85%D8%A7%D8%B2%D8%A7%D8%AF%20%D9%85%D9%86%D8%A7%D8%B7%D9%82%20%D9%85%D8%AD%D8%B1%D9%88%D9%85/%D8%AF%D8%B3%D8%AA%D9%88%D8%B1%D8%A7%D9%84%D8%B9%D9%85%D9%84%20%D8%AC%D8%AF%DB%8C%D8%AF%20%D8%AC%D8%A7%DB%8C%D8%A7%D8%A8%DB%8C%20%D9%86%DB%8C%D8%B1%D9%88%DB%8C%20%D9%87%D8%A7%DB%8C%20%D9%85%D8%AA%D8%B9%D9%87%D8%AF%20%D8%A8%D9%87%20%D8%AE%D8%AF%D9%85%D8%AA%20-%20%D8%A7%D8%B1%D8%AF%DB%8C%D8%A8%D9%87%D8%B4%D8%AA%201400%20%2B%20%D9%BE%DB%8C%D8%B1%D9%88/%D9%86%D8%A7%D9%85%D9%87%20%D9%BE%DB%8C%D8%B1%D9%88%20%D8%A7%D8%A8%D9%84%D8%A7%D8%BA%20%D8%AF%D8%B3%D8%AA%D9%88%D8%B1%D8%A7%D9%84%D8%B9%D9%85%D9%84%2015%20%D8%A7%D8%B1%D8%AF%DB%8C%D8%A8%D9%87%D8%B4%D8%AA%201400.pdf' data-s='نامه پیرو ابلاغ دستورالعمل 15 اردیبهشت 1400.pdf سهمیه مازاد مناطق محروم'><span class='badge b-pdf'>pdf</span><span class='fname'>نامه پیرو ابلاغ دستورالعمل 15 اردیبهشت 1400.pdf</span><span class='fsize'>62 KB</span></a>
+<a class='file' href='%D8%B3%D9%87%D9%85%DB%8C%D9%87%20%D9%85%D8%A7%D8%B2%D8%A7%D8%AF%20%D9%85%D9%86%D8%A7%D8%B7%D9%82%20%D9%85%D8%AD%D8%B1%D9%88%D9%85/%D9%86%D8%B3%D8%AE%D9%87%20%DA%86%D8%A7%D9%BE%DB%8C%20%D9%82%D8%A7%D9%86%D9%88%D9%86%20%D8%A8%D8%B1%D9%82%D8%B1%D8%A7%D8%B1%D9%8A%20%D8%B9%D8%AF%D8%A7%D9%84%D8%AA%20%D8%A2%D9%85%D9%88%D8%B2%D8%B4%D9%8A%20%D8%AF%D8%B1%20%D9%BE%D8%B0%D9%8A%D8%B1%D8%B4%20%D8%AF%D8%A7%D9%86%D8%B4%D8%AC%D9%88%20%D8%AF%D8%B1%20%D8%AF%D9%88%D8%B1%D9%87%20%D9%87%D8%A7%D9%8A%20%D8%AA%D8%AD%D8%B5%D9%8A%D9%84%D8%A7%D8%AA%20%D8%AA%D9%83%D9%85%D9%8A%D9%84%D9%8A%20%D9%88%20%D8%AA%D8%AE%D8%B5%D8%B5%D9%8A%20%D9%85%D8%B5%D9%88%D8%A8%20%D8%B3%D8%A7%D9%84%201389.pdf' data-s='نسخه چاپی قانون برقراري عدالت آموزشي در پذيرش دانشجو در دوره هاي تحصيلات تكميلي و تخصصي مصوب سال 1389.pdf سهمیه مازاد مناطق محروم'><span class='badge b-pdf'>pdf</span><span class='fname'>نسخه چاپی قانون برقراري عدالت آموزشي در پذيرش دانشجو در دوره هاي تحصيلات تكميلي و تخصصي مصوب سال 1389.pdf</span><span class='fsize'>442 KB</span></a>
+</div></details>
+<details class='cat' open><summary><span class='cat-title'>ضرایب محرومیت شهرها</span><span class='cat-count'>3 فایل</span></summary><div class='files'>
+<a class='file' href='%D8%B6%D8%B1%D8%A7%DB%8C%D8%A8%20%D9%85%D8%AD%D8%B1%D9%88%D9%85%DB%8C%D8%AA%20%D8%B4%D9%87%D8%B1%D9%87%D8%A7/k.pdf' data-s='k.pdf ضرایب محرومیت شهرها'><span class='badge b-pdf'>pdf</span><span class='fname'>k.pdf</span><span class='fsize'>176 KB</span></a>
+<a class='file' href='%D8%B6%D8%B1%D8%A7%DB%8C%D8%A8%20%D9%85%D8%AD%D8%B1%D9%88%D9%85%DB%8C%D8%AA%20%D8%B4%D9%87%D8%B1%D9%87%D8%A7/Section1.pdf' data-s='Section1.pdf ضرایب محرومیت شهرها'><span class='badge b-pdf'>pdf</span><span class='fname'>Section1.pdf</span><span class='fsize'>3.8 MB</span></a>
+<a class='file' href='%D8%B6%D8%B1%D8%A7%DB%8C%D8%A8%20%D9%85%D8%AD%D8%B1%D9%88%D9%85%DB%8C%D8%AA%20%D8%B4%D9%87%D8%B1%D9%87%D8%A7/Section2.pdf' data-s='Section2.pdf ضرایب محرومیت شهرها'><span class='badge b-pdf'>pdf</span><span class='fname'>Section2.pdf</span><span class='fsize'>3.8 MB</span></a>
+</div></details>
+<details class='cat' open><summary><span class='cat-title'>فرزندان شهدا</span><span class='cat-count'>1 فایل</span></summary><div class='files'>
+<a class='file' href='%D9%81%D8%B1%D8%B2%D9%86%D8%AF%D8%A7%D9%86%20%D8%B4%D9%87%D8%AF%D8%A7/%D8%AA%D8%B9%D9%87%D8%AF%D8%A7%D8%AA%20%D9%81%D8%B1%D8%B2%D9%86%D8%AF%D8%A7%D9%86%20%D8%B4%D9%87%D8%AF%D8%A7.pdf' data-s='تعهدات فرزندان شهدا.pdf فرزندان شهدا'><span class='badge b-pdf'>pdf</span><span class='fname'>تعهدات فرزندان شهدا.pdf</span><span class='fsize'>69 KB</span></a>
+</div></details>
+<details class='cat' open><summary><span class='cat-title'>فوق تخصص</span><span class='cat-count'>2 فایل</span></summary><div class='files'>
+<a class='file' href='%D9%81%D9%88%D9%82%20%D8%AA%D8%AE%D8%B5%D8%B5/%D8%AA%D8%B9%D9%87%D8%AF%D8%A7%D8%AA%20%D8%B1%D8%B4%D8%AA%D9%87%20%D9%87%D8%A7%DB%8C%20%D9%81%D9%88%D9%82%20%D8%AA%D8%AE%D8%B5%D8%B5%DB%8C91-11/91-11.doc' data-s='91-11.doc فوق تخصص'><span class='badge b-doc'>doc</span><span class='fname'>91-11.doc</span><span class='fsize'>68 KB</span></a>
+<a class='file' href='%D9%81%D9%88%D9%82%20%D8%AA%D8%AE%D8%B5%D8%B5/%D8%AA%D8%B9%D9%87%D8%AF%D8%A7%D8%AA%20%D8%B1%D8%B4%D8%AA%D9%87%20%D9%87%D8%A7%DB%8C%20%D9%81%D9%88%D9%82%20%D8%AA%D8%AE%D8%B5%D8%B5%DB%8C91-11/neshast91-11.jpg' data-s='neshast91-11.jpg فوق تخصص'><span class='badge b-img'>jpg</span><span class='fname'>neshast91-11.jpg</span><span class='fsize'>432 KB</span></a>
+</div></details>
+<details class='cat' open><summary><span class='cat-title'>قانون پزشکان و پیراپزشکان</span><span class='cat-count'>1 فایل</span></summary><div class='files'>
+<a class='file' href='%D9%82%D8%A7%D9%86%D9%88%D9%86%20%D9%BE%D8%B2%D8%B4%DA%A9%D8%A7%D9%86%20%D9%88%20%D9%BE%DB%8C%D8%B1%D8%A7%D9%BE%D8%B2%D8%B4%DA%A9%D8%A7%D9%86/%D8%B4%D8%B1%D9%88%D8%B9%20%20%D9%82%D8%A8%D9%84%20%D8%A7%D8%B2%20%D8%B7%D8%B1%D8%AD.pdf' data-s='شروع  قبل از طرح.pdf قانون پزشکان و پیراپزشکان'><span class='badge b-pdf'>pdf</span><span class='fname'>شروع  قبل از طرح.pdf</span><span class='fsize'>103 KB</span></a>
+</div></details>
+<details class='cat' open><summary><span class='cat-title'>کاهش 20 درصد تعهدات قانونی</span><span class='cat-count'>2 فایل</span></summary><div class='files'>
+<a class='file' href='%DA%A9%D8%A7%D9%87%D8%B4%2020%20%D8%AF%D8%B1%D8%B5%D8%AF%20%D8%AA%D8%B9%D9%87%D8%AF%D8%A7%D8%AA%20%D9%82%D8%A7%D9%86%D9%88%D9%86%DB%8C/20%20%D8%AF%D8%B1%D8%B5%D8%AF%20%D8%AE%D8%AF%D9%85%D8%A7%D8%AA%20%D9%85%D9%88%D8%B1%D8%AF%20%D8%AA%D8%B9%D9%87%D8%AF.pdf' data-s='20 درصد خدمات مورد تعهد.pdf کاهش 20 درصد تعهدات قانونی'><span class='badge b-pdf'>pdf</span><span class='fname'>20 درصد خدمات مورد تعهد.pdf</span><span class='fsize'>65 KB</span></a>
+<a class='file' href='%DA%A9%D8%A7%D9%87%D8%B4%2020%20%D8%AF%D8%B1%D8%B5%D8%AF%20%D8%AA%D8%B9%D9%87%D8%AF%D8%A7%D8%AA%20%D9%82%D8%A7%D9%86%D9%88%D9%86%DB%8C/20%20%D8%AF%D8%B1%D8%B5%D8%AF%DB%8C%20%D9%85%D8%AF%D8%AA%20%D8%AA%D8%B9%D9%87%D8%AF%D8%A7%D8%AA%20%D8%A8%D8%B1%D8%AE%DB%8C%20%D8%B1%D8%B4%D8%AA%D9%87%20%20%D9%87%D8%A7.pdf' data-s='20 درصدی مدت تعهدات برخی رشته  ها.pdf کاهش 20 درصد تعهدات قانونی'><span class='badge b-pdf'>pdf</span><span class='fname'>20 درصدی مدت تعهدات برخی رشته  ها.pdf</span><span class='fsize'>93 KB</span></a>
+</div></details>
+<details class='cat' open><summary><span class='cat-title'>کاهش تعهدات خدمت در بخش های کرونا</span><span class='cat-count'>3 فایل</span></summary><div class='files'>
+<a class='file' href='%DA%A9%D8%A7%D9%87%D8%B4%20%D8%AA%D8%B9%D9%87%D8%AF%D8%A7%D8%AA%20%D8%AE%D8%AF%D9%85%D8%AA%20%D8%AF%D8%B1%20%D8%A8%D8%AE%D8%B4%20%D9%87%D8%A7%DB%8C%20%DA%A9%D8%B1%D9%88%D9%86%D8%A7/%D8%A7%D8%B5%D9%84%D8%A7%D8%AD%20%D8%A8%D8%AE%D8%B4%20%D9%86%D8%A7%D9%85%D9%87%20%DA%A9%D8%B3%D8%B1%20%D8%AE%D8%B3%D8%A7%D8%B1%D8%AA%20%D9%87%D8%B2%DB%8C%D9%86%D9%87%20%D8%A7%D8%B3%D8%AA%D9%86%DA%A9%D8%A7%D9%81%20%D8%AF%D8%B1%20%D8%AF%D9%88%D8%B1%D8%A7%D9%86%20%DA%A9%D8%B1%D9%88%D9%86%D8%A7%20-%20%D9%88%D8%B2%DB%8C%D8%B1.pdf' data-s='اصلاح بخش نامه کسر خسارت هزینه استنکاف در دوران کرونا - وزیر.pdf کاهش تعهدات خدمت در بخش های کرونا'><span class='badge b-pdf'>pdf</span><span class='fname'>اصلاح بخش نامه کسر خسارت هزینه استنکاف در دوران کرونا - وزیر.pdf</span><span class='fsize'>116 KB</span></a>
+<a class='file' href='%DA%A9%D8%A7%D9%87%D8%B4%20%D8%AA%D8%B9%D9%87%D8%AF%D8%A7%D8%AA%20%D8%AE%D8%AF%D9%85%D8%AA%20%D8%AF%D8%B1%20%D8%A8%D8%AE%D8%B4%20%D9%87%D8%A7%DB%8C%20%DA%A9%D8%B1%D9%88%D9%86%D8%A7/%D9%86%D8%A7%D9%85%D9%87%2029%20%D8%A7%D8%B1%D8%AF%DB%8C%D8%A8%D9%87%D8%B4%D8%AA%201398%20-%20%D9%88%D8%B2%DB%8C%D8%B1.jpg' data-s='نامه 29 اردیبهشت 1398 - وزیر.jpg کاهش تعهدات خدمت در بخش های کرونا'><span class='badge b-img'>jpg</span><span class='fname'>نامه 29 اردیبهشت 1398 - وزیر.jpg</span><span class='fsize'>59 KB</span></a>
+<a class='file' href='%DA%A9%D8%A7%D9%87%D8%B4%20%D8%AA%D8%B9%D9%87%D8%AF%D8%A7%D8%AA%20%D8%AE%D8%AF%D9%85%D8%AA%20%D8%AF%D8%B1%20%D8%A8%D8%AE%D8%B4%20%D9%87%D8%A7%DB%8C%20%DA%A9%D8%B1%D9%88%D9%86%D8%A7/%D9%86%D8%A7%D9%85%D9%87%20%D9%87%D8%A7%DB%8C%20%DA%A9%D8%A7%D9%87%D8%B4%20%D8%AA%D8%B9%D9%87%D8%AF%D8%A7%D8%AA%20%D9%86%D8%A7%D8%B4%DB%8C%20%D8%A7%D8%B2%20%DA%A9%D8%B1%D9%88%D9%86%D8%A7%20.pdf' data-s='نامه های کاهش تعهدات ناشی از کرونا .pdf کاهش تعهدات خدمت در بخش های کرونا'><span class='badge b-pdf'>pdf</span><span class='fname'>نامه های کاهش تعهدات ناشی از کرونا .pdf</span><span class='fsize'>621 KB</span></a>
+</div></details>
+<details class='cat' open><summary><span class='cat-title'>محاسبه کارانه</span><span class='cat-count'>7 فایل</span></summary><div class='files'>
+<a class='file' href='%D9%85%D8%AD%D8%A7%D8%B3%D8%A8%D9%87%20%DA%A9%D8%A7%D8%B1%D8%A7%D9%86%D9%87/1403%20-%20%D9%85%D8%B5%D9%88%D8%A8%D9%87%20%D8%B4%D9%88%D8%B1%D8%A7%DB%8C%20%D8%AD%D9%82%D9%88%D9%82%20%D9%88%20%D8%AF%D8%B3%D8%AA%D9%85%D8%B2%D8%AF%20%D8%AF%D8%B1%20%D8%AE%D8%B5%D9%88%D8%B5%20%D9%BE%D8%B1%D8%AF%D8%A7%D8%AE%D8%AA%20%D9%BE%D9%84%DA%A9%D8%A7%D9%86%DB%8C%20%DA%A9%D8%A7%D8%B1%D8%A7%D9%86%D9%87%20%D9%BE%D8%B2%D8%B4%DA%A9%D8%A7%D9%86%20%D9%85%D8%B5%D9%88%D8%A8%20%D8%B3%D8%A7%D9%84%20.pdf' data-s='1403 - مصوبه شورای حقوق و دستمزد در خصوص پرداخت پلکانی کارانه پزشکان مصوب سال .pdf محاسبه کارانه'><span class='badge b-pdf'>pdf</span><span class='fname'>1403 - مصوبه شورای حقوق و دستمزد در خصوص پرداخت پلکانی کارانه پزشکان مصوب سال .pdf</span><span class='fsize'>337 KB</span></a>
+<a class='file' href='%D9%85%D8%AD%D8%A7%D8%B3%D8%A8%D9%87%20%DA%A9%D8%A7%D8%B1%D8%A7%D9%86%D9%87/%D9%BE%D8%B1%D8%AF%D8%A7%D8%AE%D8%AA%20%D9%86%D8%B8%D8%A7%D9%85%20%D8%A7%D8%B1%D8%AC%D8%A7%D8%B9/%D8%A8%D9%86%D8%A7%D9%85%20%D8%AE%D8%AF%D8%A7%20%D8%B4%D8%A8%DA%A9%D9%87%20%D8%A8%D9%87%D8%AF%D8%A7%D8%B4%D8%AA.pdf1.pdf' data-s='بنام خدا شبکه بهداشت.pdf1.pdf محاسبه کارانه'><span class='badge b-pdf'>pdf</span><span class='fname'>بنام خدا شبکه بهداشت.pdf1.pdf</span><span class='fsize'>103 KB</span></a>
+<a class='file' href='%D9%85%D8%AD%D8%A7%D8%B3%D8%A8%D9%87%20%DA%A9%D8%A7%D8%B1%D8%A7%D9%86%D9%87/%D9%BE%D8%B1%D8%AF%D8%A7%D8%AE%D8%AA%20%D9%86%D8%B8%D8%A7%D9%85%20%D8%A7%D8%B1%D8%AC%D8%A7%D8%B9/%D8%AF%D8%B3%D8%AA%D9%88%D8%B1%20%D8%A7%D9%84%D8%B9%D9%85%D9%84%20%D9%BE%D8%B1%D8%AF%D8%A7%D8%AE%D8%AA%20%D8%AA%D8%B1%DA%A9%DB%8C%D8%A8%DB%8C%20%D9%BE%D8%B2%D8%B4%DA%A9%D8%A7%D9%86%20%D8%B3%D8%B7%D8%AD%202%20%D9%88%203%20%20%D8%A7%D8%A8%D9%84%D8%A7%D8%BA%20%D9%81%D8%B1%D9%85%D8%AA%20%D8%A2%D8%B2%D9%85%D8%A7%DB%8C%D8%B4%DB%8C%20%D8%AF%D8%B1%D8%AE%D9%88%D8%A7%D8%B3%D8%AA.pdf' data-s='دستور العمل پرداخت ترکیبی پزشکان سطح 2 و 3  ابلاغ فرمت آزمایشی درخواست.pdf محاسبه کارانه'><span class='badge b-pdf'>pdf</span><span class='fname'>دستور العمل پرداخت ترکیبی پزشکان سطح 2 و 3  ابلاغ فرمت آزمایشی درخواست.pdf</span><span class='fsize'>140 KB</span></a>
+<a class='file' href='%D9%85%D8%AD%D8%A7%D8%B3%D8%A8%D9%87%20%DA%A9%D8%A7%D8%B1%D8%A7%D9%86%D9%87/%D8%AF%D8%B3%D8%AA%D9%88%D8%B1%D8%A7%D9%84%D8%B9%D9%85%D9%84%20%D9%BE%D8%B1%D8%AF%D8%A7%D8%AE%D8%AA%20%DA%A9%D8%A7%D8%B1%D8%A7%D9%86%D9%87%20%D9%BE%D8%B2%D8%B4%DA%A9%D8%A7%D9%86.pdf' data-s='دستورالعمل پرداخت کارانه پزشکان.pdf محاسبه کارانه'><span class='badge b-pdf'>pdf</span><span class='fname'>دستورالعمل پرداخت کارانه پزشکان.pdf</span><span class='fsize'>4.0 MB</span></a>
+<a class='file' href='%D9%85%D8%AD%D8%A7%D8%B3%D8%A8%D9%87%20%DA%A9%D8%A7%D8%B1%D8%A7%D9%86%D9%87/%D9%85%D8%AD%D8%A7%D8%B3%D8%A8%D9%87%20%DA%A9%D8%A7%D8%B1%D8%A7%D9%86%D9%87%20%D9%BE%D8%B2%D8%B4%DA%A9%D8%A7%D9%86%20%D8%AF%D8%B1%20%D8%B3%D8%A7%D9%84%201402-%201.pdf' data-s='محاسبه کارانه پزشکان در سال 1402- 1.pdf محاسبه کارانه'><span class='badge b-pdf'>pdf</span><span class='fname'>محاسبه کارانه پزشکان در سال 1402- 1.pdf</span><span class='fsize'>226 KB</span></a>
+<a class='file' href='%D9%85%D8%AD%D8%A7%D8%B3%D8%A8%D9%87%20%DA%A9%D8%A7%D8%B1%D8%A7%D9%86%D9%87/%D9%85%D8%AD%D8%A7%D8%B3%D8%A8%D9%87%20%DA%A9%D8%B1%DA%A9%D8%B1%D8%AF%20%D9%BE%D8%B2%D8%B4%DA%A9%D8%A7%D9%86%20%D8%AF%D8%B1%20%D8%B3%D8%A7%D9%84%201404.pdf' data-s='محاسبه کرکرد پزشکان در سال 1404.pdf محاسبه کارانه'><span class='badge b-pdf'>pdf</span><span class='fname'>محاسبه کرکرد پزشکان در سال 1404.pdf</span><span class='fsize'>208 KB</span></a>
+<a class='file' href='%D9%85%D8%AD%D8%A7%D8%B3%D8%A8%D9%87%20%DA%A9%D8%A7%D8%B1%D8%A7%D9%86%D9%87/%D9%86%D8%AD%D9%88%D9%87%20%D9%85%D8%AD%D8%A7%D8%B3%D8%A8%D9%87%20%DA%A9%D8%A7%D8%B1%D8%A7%D9%86%D9%87%20%D9%BE%D8%B2%D8%B4%DA%A9%D8%A7%D9%86%20%D8%AF%D8%B1%20%D8%B3%D8%A7%D9%84%201402.pdf' data-s='نحوه محاسبه کارانه پزشکان در سال 1402.pdf محاسبه کارانه'><span class='badge b-pdf'>pdf</span><span class='fname'>نحوه محاسبه کارانه پزشکان در سال 1402.pdf</span><span class='fsize'>3.8 MB</span></a>
+</div></details>
+<details class='cat' open><summary><span class='cat-title'>مرخصی زایمان</span><span class='cat-count'>3 فایل</span></summary><div class='files'>
+<a class='file' href='%D9%85%D8%B1%D8%AE%D8%B5%DB%8C%20%D8%B2%D8%A7%DB%8C%D9%85%D8%A7%D9%86/%D9%84%D8%BA%D9%88%20%D9%85%D8%B1%D8%AE%D8%B5%DB%8C%20%D8%B2%D8%A7%DB%8C%D9%85%D8%A7%D9%86/3714.doc' data-s='3714.doc مرخصی زایمان'><span class='badge b-doc'>doc</span><span class='fname'>3714.doc</span><span class='fsize'>90 KB</span></a>
+<a class='file' href='%D9%85%D8%B1%D8%AE%D8%B5%DB%8C%20%D8%B2%D8%A7%DB%8C%D9%85%D8%A7%D9%86/%D9%BE%D8%B1%D8%AF%D8%A7%D8%AE%D8%AA%20%D8%AD%D9%82%D9%88%D9%82%20%D9%85%D8%B1%D8%AE%D8%B5%DB%8C%20%D8%B2%D8%A7%DB%8C%D9%85%D8%A7%D9%86%20-%20%D9%88%D8%B2%DB%8C%D8%B1.pdf' data-s='پرداخت حقوق مرخصی زایمان - وزیر.pdf مرخصی زایمان'><span class='badge b-pdf'>pdf</span><span class='fname'>پرداخت حقوق مرخصی زایمان - وزیر.pdf</span><span class='fsize'>116 KB</span></a>
+<a class='file' href='%D9%85%D8%B1%D8%AE%D8%B5%DB%8C%20%D8%B2%D8%A7%DB%8C%D9%85%D8%A7%D9%86/%D9%84%D8%BA%D9%88%20%D9%85%D8%B1%D8%AE%D8%B5%DB%8C%20%D8%B2%D8%A7%DB%8C%D9%85%D8%A7%D9%86/%D8%B4%DA%A9%D8%A7%DB%8C%D8%AA.docx' data-s='شکایت.docx مرخصی زایمان'><span class='badge b-doc'>docx</span><span class='fname'>شکایت.docx</span><span class='fsize'>26 KB</span></a>
+</div></details>
+<details class='cat' open><summary><span class='cat-title'>ممنوعیت ها</span><span class='cat-count'>4 فایل</span></summary><div class='files'>
+<a class='file' href='%D9%85%D9%85%D9%86%D9%88%D8%B9%DB%8C%D8%AA%20%D9%87%D8%A7/%D8%A8%D8%AE%D8%B4%D9%86%D8%A7%D9%85%D9%87%20%D9%85%D9%85%D9%86%D9%88%D8%B9%DB%8C%D8%AA%20%D8%A7%D9%86%D8%AC%D8%A7%D9%85%20%D8%B9%D9%85%D9%84%20%D9%84%D8%A7%D8%A8%DB%8C%D8%A7%20%D9%BE%D9%84%D8%A7%D8%B3%D8%AA%DB%8C%20%28%D8%AA%D8%B1%D9%85%DB%8C%D9%85%20%D9%BE%D9%84%D8%A7%D8%B3%D8%AA%DB%8C%DA%A9%20%D9%85%D8%AF%D8%AE%D9%84%20%D9%88%D8%A7%DA%98%D9%86%20%29%20%D8%AF%D8%B1%20%D9%85%D8%B7%D8%A8.pdf' data-s='بخشنامه ممنوعیت انجام عمل لابیا پلاستی (ترمیم پلاستیک مدخل واژن ) در مطب.pdf ممنوعیت ها'><span class='badge b-pdf'>pdf</span><span class='fname'>بخشنامه ممنوعیت انجام عمل لابیا پلاستی (ترمیم پلاستیک مدخل واژن ) در مطب.pdf</span><span class='fsize'>112 KB</span></a>
+<a class='file' href='%D9%85%D9%85%D9%86%D9%88%D8%B9%DB%8C%D8%AA%20%D9%87%D8%A7/%D8%BA%DB%8C%D8%B1%D9%85%D8%AC%D8%A7%D8%B2%20%D8%A8%D9%88%D8%AF%D9%86%20%D9%81%D8%B9%D8%A7%D9%84%DB%8C%D8%AA%20%D9%BE%D8%B2%D8%B4%DA%A9%D8%A7%D9%86%20%D9%85%D8%AA%D8%AE%D8%B5%D8%B5%20%D8%A8%D8%AE%D8%B4%20%D8%AF%D9%88%D9%84%D8%AA%DB%8C%20%D8%AF%D8%B1%20%D8%A8%D8%AE%D8%B4%20%D8%AE%D8%B5%D9%88%D8%B5%DB%8C%20%D8%AF%D8%B1%20%D8%B3%D8%A7%D8%B9%D8%A7%D8%AA%20%D8%A7%D8%AF%D8%A7%D8%B1%DB%8C%20.pdf' data-s='غیرمجاز بودن فعالیت پزشکان متخصص بخش دولتی در بخش خصوصی در ساعات اداری .pdf ممنوعیت ها'><span class='badge b-pdf'>pdf</span><span class='fname'>غیرمجاز بودن فعالیت پزشکان متخصص بخش دولتی در بخش خصوصی در ساعات اداری .pdf</span><span class='fsize'>122 KB</span></a>
+<a class='file' href='%D9%85%D9%85%D9%86%D9%88%D8%B9%DB%8C%D8%AA%20%D9%87%D8%A7/%D9%85%D9%85%D9%86%D9%88%D8%B9%DB%8C%D8%AA%20%D8%A7%D8%B4%D8%AA%D8%BA%D8%A7%D9%84%20%D8%A7%D8%B9%D8%B6%D8%A7%DB%8C%20%D9%87%DB%8C%D8%A7%D8%AA%20%D8%B9%D9%84%D9%85%DB%8C%20%D8%AA%D9%85%D8%A7%D9%85%20%D9%88%D9%82%D8%AA%20%D8%AC%D8%BA%D8%B1%D8%A7%D9%81%DB%8C%D8%A7%DB%8C%DB%8C%20%D8%AF%D8%B1%20%D8%A8%D8%AE%D8%B4%20%D8%AE%D8%B5%D9%88%D8%B5%DB%8C.pdf' data-s='ممنوعیت اشتغال اعضای هیات علمی تمام وقت جغرافیایی در بخش خصوصی.pdf ممنوعیت ها'><span class='badge b-pdf'>pdf</span><span class='fname'>ممنوعیت اشتغال اعضای هیات علمی تمام وقت جغرافیایی در بخش خصوصی.pdf</span><span class='fsize'>97 KB</span></a>
+<a class='file' href='%D9%85%D9%85%D9%86%D9%88%D8%B9%DB%8C%D8%AA%20%D9%87%D8%A7/%D9%85%D9%85%D9%86%D9%88%D8%B9%DB%8C%D8%AA%20%D9%87%D8%B1%DA%AF%D9%88%D9%86%D9%87%20%D8%B3%D8%A7%D8%AE%D8%AA%20%D9%88%20%D9%81%D8%B1%D9%88%D8%B4%20%D8%B9%DB%8C%D9%86%DA%A9%20%D8%B7%D8%A8%DB%8C%20%D8%AF%D8%B1%20%D9%85%D8%B7%D8%A8%20%D9%85%D8%AA%D8%AE%D8%B5%D8%B5%DB%8C%D9%86%20%DA%86%D8%B4%D9%85%20%D9%BE%D8%B2%D8%B4%DA%A9%DB%8C.pdf' data-s='ممنوعیت هرگونه ساخت و فروش عینک طبی در مطب متخصصین چشم پزشکی.pdf ممنوعیت ها'><span class='badge b-pdf'>pdf</span><span class='fname'>ممنوعیت هرگونه ساخت و فروش عینک طبی در مطب متخصصین چشم پزشکی.pdf</span><span class='fsize'>184 KB</span></a>
+</div></details>
+<details class='cat' open><summary><span class='cat-title'>نشست های تخصصی</span><span class='cat-count'>1 فایل</span></summary><div class='files'>
+<a class='file' href='%D9%86%D8%B4%D8%B3%D8%AA%20%D9%87%D8%A7%DB%8C%20%D8%AA%D8%AE%D8%B5%D8%B5%DB%8C/neshast91-12.jpg' data-s='neshast91-12.jpg نشست های تخصصی'><span class='badge b-img'>jpg</span><span class='fname'>neshast91-12.jpg</span><span class='fsize'>364 KB</span></a>
+</div></details>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="footer" id="contact">
+  <div class="container">
+    <div class="grid-12">
+      <div style="grid-column:span 12">
+        <a href="#" class="logo">
+          <span class="logo-mark" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l8 4v5c0 5-3.5 8-8 9-4.5-1-8-4-8-9V7l8-4z"/><path d="M9 12l2 2 4-4"/></svg></span>
+          <span>بهداشت محیط</span>
+        </a>
+        <p style="margin-top:14px;max-width:520px">معاونت درمان دانشگاه علوم پزشکی کردستان، مدیریت نظارت و اعتباربخشی امور درمان، بهداشت محیط بیمارستان.</p>
+        <p style="margin-top:10px;max-width:520px">تماس: <a href="mailto:jbagheri.mukdarman@gmail.com" style="color:var(--primary);font-weight:700;direction:ltr;unicode-bidi:isolate">jbagheri.mukdarman@gmail.com</a></p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© ۱۴۰۵ معاونت درمان دانشگاه علوم پزشکی کردستان</span>
+      <span>همه فایل‌ها به صورت محلی باز می‌شوند</span>
+      <span>Created by Jamal Bagheri, an expert in healthcare supervision and accreditation, with a bachelor's degree in environmental health and a master's degree in HSE.</span>
+    </div>
+  </div>
+</footer>
+<button class="totop" id="top" aria-label="بازگشت به بالا">↑</button>
+
+<script>
+(function(){
+  var root=document.documentElement;
+  root.classList.add('js');
+
+  /* Theme: saved choice, otherwise system preference (same key as the landing page) */
+  var saved=localStorage.getItem('env-theme');
+  var dark=window.matchMedia&&matchMedia('(prefers-color-scheme: dark)').matches;
+  root.dataset.theme=saved||(dark?'dark':'light');
+  document.getElementById('theme').addEventListener('click',function(){
+    var next=root.dataset.theme==='dark'?'light':'dark';
+    root.dataset.theme=next; localStorage.setItem('env-theme',next);
+  });
+
+  var nav=document.getElementById('nav');
+  var top=document.getElementById('top');
+  window.addEventListener('scroll',function(){
+    nav.classList.toggle('scrolled',scrollY>8);
+    top.classList.toggle('show',scrollY>400);
+  },{passive:true});
+  top.addEventListener('click',function(){window.scrollTo({top:0,behavior:'smooth'});});
+
+  /* Category cards: colour badge + chevron */
+  var pal=[['#4F46E5','#7C3AED'],['#10B981','#059669'],['#F59E0B','#D97706'],['#EC4899','#BE185D'],['#0EA5E9','#0369A1'],['#8B5CF6','#6D28D9'],['#EF4444','#B91C1C'],['#14B8A6','#0F766E'],['#84CC16','#4D7C0F'],['#F97316','#C2410C'],['#06B6D4','#0E7490'],['#A855F7','#7E22ce'],['#64748B','#334155'],['#E11D48','#9F1239']];
+  var cats=[].slice.call(document.querySelectorAll('.cat'));
+  cats.forEach(function(c,i){
+    var col=pal[i%pal.length];
+    c.style.setProperty('--c1',col[0]); c.style.setProperty('--c2',col[1]);
+    var s=c.querySelector('summary');
+    var n=document.createElement('span'); n.className='num'; n.textContent=i+1;
+    s.insertBefore(n,s.firstChild);
+    var ch=document.createElement('span'); ch.className='chev'; ch.textContent='▾';
+    s.appendChild(ch);
+  });
+
+  /* Reveal on scroll */
+  var rev=document.querySelectorAll('.reveal');
+  if('IntersectionObserver' in window){
+    var io=new IntersectionObserver(function(es){
+      es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target);}});
+    },{threshold:.08,rootMargin:'0px 0px -30px 0px'});
+    rev.forEach(function(el,i){el.style.transitionDelay=(i%4)*70+'ms';io.observe(el);});
+  } else {rev.forEach(function(el){el.classList.add('in');});}
+
+  /* Count-up numbers */
+  document.querySelectorAll('[data-count]').forEach(function(el){
+    var target=+el.dataset.count, start=null, dur=1100;
+    var o=new IntersectionObserver(function(es){
+      if(!es[0].isIntersecting)return; o.disconnect();
+      requestAnimationFrame(function step(t){
+        if(start===null)start=t;
+        var p=Math.min((t-start)/dur,1), v=Math.round(target*(1-Math.pow(1-p,3)));
+        el.textContent=v.toLocaleString('fa-IR');
+        if(p<1)requestAnimationFrame(step);
+      });
+    });
+    o.observe(el);
+  });
+
+  /* Search + type filter */
+  var q=document.getElementById('q'), none=document.getElementById('none'), filt='all';
+  var files=[].slice.call(document.querySelectorAll('.file'));
+  files.forEach(function(f){f.dataset.ext=f.querySelector('.badge').textContent.trim().toLowerCase();});
+  var fmap={pdf:['pdf'],jpg:['jpg','jpeg','png'],html:['html','htm']};
+
+  function apply(){
+    var t=q.value.trim().toLowerCase(), total=0;
+    cats.forEach(function(c){
+      var n=0;
+      c.querySelectorAll('.file').forEach(function(f){
+        var okQ=!t||f.dataset.s.indexOf(t)!==-1;
+        var okF=filt==='all'||fmap[filt].indexOf(f.dataset.ext)!==-1;
+        var ok=okQ&&okF;
+        f.style.display=ok?'':'none';
+        if(ok)n++;
+      });
+      var titleMatch=!!t&&c.querySelector('.cat-title').textContent.toLowerCase().indexOf(t)!==-1;
+      if(titleMatch&&!n&&filt==='all'){
+        c.querySelectorAll('.file').forEach(function(f){f.style.display='';});
+        n=c.querySelectorAll('.file').length;
+      }
+      c.style.display=n?'':'none';
+      if(t||filt!=='all')c.open=true;
+      c.querySelector('.cat-count').textContent=n.toLocaleString('fa-IR')+' فایل';
+      total+=n;
+    });
+    none.style.display=total?'none':'block';
+  }
+
+  document.querySelectorAll('.chip').forEach(function(b){
+    b.addEventListener('click',function(){
+      document.querySelectorAll('.chip').forEach(function(x){x.classList.remove('on');});
+      b.classList.add('on'); filt=b.dataset.f; apply();
+    });
+  });
+  q.addEventListener('input',apply);
+  document.addEventListener('keydown',function(e){
+    if(e.key==='/'&&document.activeElement!==q){e.preventDefault();q.focus();}
+  });
+})();
+</script>
+</body>
+</html>
